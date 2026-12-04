@@ -1,0 +1,1255 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#08090b">
+    <title>Car Code | Premium Car Detailing</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- =============== HEADER =============== -->
+
+<header class="site-header" id="siteHeader">
+
+    <div class="landing-nav">
+        <a href="index.html" class="brand">
+            <img src="images/car-code-logo-white.png" alt="Car Code">
+        </a>
+
+       
+
+        <button class="drawer-open" id="drawerOpen"
+                aria-label="Open navigation" aria-expanded="false">
+            <span>MENU</span>
+            <i class="fa-solid fa-bars-staggered"></i>
+        </button>
+    </div>
+
+    <!-- Sticky navigation after scrolling -->
+    <div class="sticky-nav">
+        <a href="index.html" class="brand brand-dark">
+            <img src="images/car-code-logo-black.png" alt="Car Code">
+        </a>
+
+        <nav class="desktop-links">
+            <a class="active" href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+
+            <div class="nav-dropdown">
+                <a href="#services">Services <i class="fa-solid fa-chevron-down"></i></a>
+
+                <div class="dropdown-panel">
+                    <a href="polymercoating.html">Polymer Coating</a>
+                    <a href="ceramic-coating.html">Ceramic Coating</a>
+                    <a href="graphene-coating.html">Graphene Coating</a>
+                    <a href="boron-graphene-coating.html">Boron Graphene Coating</a>
+                    <a href="interior-detailing.html">Car Interior Detailing</a>
+                    <a href="underbody-coating.html">Underbody Coating</a>
+                    <a href="car-denting-painting.html">Car Denting &amp; Painting</a>
+                </div>
+            </div>
+
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+
+        <a href="contact.html" class="sticky-cta">
+            GET A QUOTE <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
+
+        <button class="sticky-menu" id="stickyMenu" aria-label="Open navigation">
+            <i class="fa-solid fa-bars-staggered"></i>
+        </button>
+    </div>
+</header>
+
+
+<!-- =============== RIGHT SIDE DRAWER =============== -->
+
+<div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+<aside class="side-drawer" id="sideDrawer" aria-hidden="true">
+
+    <div class="drawer-head">
+        <a href="index.html" class="drawer-logo">
+            <img src="images/car-code-logo-white.png" alt="Car Code">
+        </a>
+
+        <button class="drawer-close" id="drawerClose" aria-label="Close menu">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+    </div>
+
+    <p class="drawer-label">NAVIGATE / CAR CODE</p>
+
+    <nav class="drawer-links">
+        <a href="index.html"><span>01</span>Home<i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        <a href="about.html"><span>02</span>About Us<i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+
+        <div class="drawer-services">
+            <button class="drawer-service-toggle" id="serviceToggle" aria-expanded="false">
+                <span>03</span>Services<i class="fa-solid fa-plus"></i>
+            </button>
+
+            <div class="drawer-service-list" id="serviceList">
+                <a href="polymercoating.html">Polymer Coating</a>
+                <a href="ceramic-coating.html">Ceramic Coating</a>
+                <a href="graphene-coating.html">Graphene Coating</a>
+                <a href="boron-graphene-coating.html">Boron Graphene Coating</a>
+                <a href="interior-detailing.html">Car Interior Detailing</a>
+                <a href="underbody-coating.html">Underbody Coating</a>
+                <a href="car-denting-painting.html">Car Denting &amp; Painting</a>
+            </div>
+        </div>
+
+        <a href="gallery.html"><span>04</span>Gallery<i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        <a href="contact.html"><span>05</span>Contact Us<i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+    </nav>
+
+    <div class="drawer-bottom">
+        <p>YOUR CAR DESERVES<br><em>THE CAR CODE FINISH.</em></p>
+
+        <a href="contact.html" class="drawer-contact">
+            START YOUR PROJECT <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+        <div class="drawer-social">
+            <span>FOLLOW THE DETAIL</span>
+            <div>
+                <a href="https://www.instagram.com/carcodeautostudio/?hl=en" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=61594338495626" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://wa.me/917306664148"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Chat with us on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+</a>
+            </div>
+        </div>
+    </div>
+
+</aside>
+
+
+<main>
+
+
+
+<!-- =============== CAR CODE VIDEO HERO =============== -->
+
+<!-- <section class="car-hero" id="home">
+
+    
+    <div class="car-hero-bg">
+        <video
+            class="car-hero-video"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="metadata"
+           
+            aria-hidden="true">
+
+            <source src="images/banner-video.mp4" type="video/mp4">
+
+            Your browser does not support HTML5 video.
+        </video>
+    </div>
+
+   
+    <div class="car-hero-overlay"></div>
+
+   
+    <div class="car-hero-content">
+
+        <span class="car-hero-tag">
+            <span></span>
+            PREMIUM AUTOMOTIVE DETAILING
+        </span>
+
+        <h1>
+            YOUR CAR.<br>
+            YOUR <span>STATEMENT.</span>
+        </h1>
+
+        <p>
+            Experience premium automotive detailing, advanced paint
+            protection and a flawless finish crafted for your car.
+        </p>
+
+        
+        <div class="car-hero-buttons">
+
+            <a href="#services" class="hero-btn hero-btn-red">
+                EXPLORE OUR SERVICES
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+            <a href="contact.html" class="hero-btn hero-btn-outline">
+                CONTACT US
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+
+        </div>
+
+        
+        <div class="car-hero-bottom">
+            <span>01 / PREMIUM CAR CARE</span>
+
+            <span>
+                DETAILING <i>•</i>
+                PROTECTION <i>•</i>
+                PERFECTION
+            </span>
+        </div>
+
+    </div>
+
+    <div class="car-hero-side-text">
+        DRIVE THE DIFFERENCE
+    </div>
+
+    
+    <a href="#about" class="car-hero-scroll">
+        <span>SCROLL TO DISCOVER</span>
+        <i class="fa-solid fa-arrow-down"></i>
+    </a>
+
+</section> -->
+
+
+<!-- =============== VIDEO ONLY HERO BANNER =============== -->
+
+<section class="car-hero" id="home">
+
+    <div class="car-hero-bg">
+        <video
+            class="car-hero-video"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="metadata"
+           >
+
+            <source src="images/banner-video.mp4" type="video/mp4">
+
+            Your browser does not support HTML5 video.
+        </video>
+    </div>
+<div class="car-hero-overlay"></div>
+
+<div class="car-hero-content video-banner-content">
+    <span class="car-hero-tag">
+        <span></span>
+        PREMIUM AUTOMOTIVE DETAILING
+    </span>
+
+    <h1>
+        YOUR CAR.<br>
+        YOUR <span>STATEMENT.</span>
+    </h1>
+
+    <p>
+        Experience premium automotive detailing, advanced paint
+        protection and a flawless finish crafted for your car.
+    </p>
+
+    <div class="car-hero-buttons">
+        <a href="#services" class="hero-btn hero-btn-red">
+            EXPLORE OUR SERVICES
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+        <a href="contact.html" class="hero-btn hero-btn-outline">
+            CONTACT US
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
+    </div>
+</div>
+</section>
+
+<!-- =============== END VIDEO BANNER =============== -->
+
+
+<!-- =============== ABOUT CAR CODE =============== -->
+<section class="cc-about py-5" id="about">
+    <div class="container-fluid cc-about-container">
+
+        <!-- Section heading -->
+        <div class="row align-items-end cc-about-heading reveal">
+            <div class="col-lg-8">
+                <span class="cc-eyebrow">
+                    <span class="cc-eyebrow-line"></span>
+                    WHO WE ARE
+                </span>
+
+                <h2 class="cc-about-title">
+                    MORE THAN A DETAIL.
+                    <span>IT'S A STATEMENT.</span>
+                </h2>
+            </div>
+
+            <div class="col-lg-4 mt-3 mt-lg-0">
+                <p class="cc-heading-note">
+                    Precision care. Refined finishes. Protection
+                    that keeps your car looking its best.
+                </p>
+            </div>
+        </div>
+
+        <!-- Main about layout -->
+        <div class="row g-4 cc-about-main">
+
+            <!-- Image collage -->
+            <div class="col-lg-6 reveal">
+                <div class="cc-about-visual">
+
+                    <div class="cc-about-image-main">
+                        <img
+                            src="images/about_main.png"
+                            alt="Professional automotive detailing"
+                            loading="lazy">
+
+                        <div class="cc-image-shade"></div>
+
+                        <div class="cc-image-caption">
+                            <span>01 / THE CAR CODE EXPERIENCE</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </div>
+                    </div>
+
+                    <div class="cc-about-image-small">
+                        <img
+                            src="images/about_small.png"
+                            alt="Premium car finish"
+                            loading="lazy">
+                    </div>
+
+                    <div class="cc-about-stamp">
+                        <i class="fa-solid fa-car-side"></i>
+                        <span>DRIVE</span>
+                        <strong>WITH PRIDE.</strong>
+                    </div>
+
+                    <span class="cc-about-vertical">DETAIL / PROTECT / PERFORM</span>
+                </div>
+            </div>
+
+            <!-- About content -->
+            <div class="col-lg-6 reveal">
+                <div class="cc-about-copy">
+
+                    <span class="cc-about-number">01 — OUR STORY</span>
+
+                    <h3>
+                        YOUR CAR DESERVES
+                        <span>EXTRAORDINARY CARE.</span>
+                    </h3>
+
+                    <p>
+                        At Car Code, we believe that every vehicle deserves
+                        attention to detail. Our approach combines careful
+                        workmanship, modern detailing techniques and
+                        quality-focused products to enhance your car's
+                        appearance and help protect its finish.
+                    </p>
+
+                    <p>
+                        From paint enhancement and advanced coatings to
+                        interior care and denting and painting, we aim to
+                        deliver a refined finish with attention given to
+                        every detail.
+                    </p>
+
+                    <div class="cc-about-points">
+                        <div class="cc-about-point">
+                            <span class="cc-point-icon">
+                                <i class="fa-solid fa-gem"></i>
+                            </span>
+                            <div>
+                                <h4>ATTENTION TO DETAIL</h4>
+                                <p>Careful work with a focus on every finish.</p>
+                            </div>
+                        </div>
+
+                        <div class="cc-about-point">
+                            <span class="cc-point-icon">
+                                <i class="fa-solid fa-shield-halved"></i>
+                            </span>
+                            <div>
+                                <h4>PAINT & SURFACE CARE</h4>
+                                <p>Solutions for appearance and surface protection.</p>
+                            </div>
+                        </div>
+
+                        <div class="cc-about-point">
+                            <span class="cc-point-icon">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                            </span>
+                            <div>
+                                <h4>REFINED FINISH</h4>
+                                <p>A clean, polished look for your vehicle.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#services" class="cc-about-btn">
+                        DISCOVER OUR SERVICES
+                        <span><i class="fa-solid fa-arrow-right"></i></span>
+                    </a>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Statistics strip -->
+        <div class="cc-about-stats reveal">
+            <div class="row g-0">
+
+                <div class="col-6 col-lg-3">
+                    <div class="cc-stat">
+                        <i class="fa-solid fa-car"></i>
+                        <h3><span class="cc-counter" data-target="7">0</span><sup>+</sup></h3>
+                        <p>DETAILING SERVICES</p>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <div class="cc-stat">
+                        <i class="fa-solid fa-spray-can-sparkles"></i>
+                        <h3><span class="cc-counter" data-target="3">0</span><sup>+</sup></h3>
+                        <p>COATING OPTIONS</p>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <div class="cc-stat">
+                        <i class="fa-solid fa-star"></i>
+                        <h3>PREMIUM</h3>
+                        <p>CARE APPROACH</p>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <div class="cc-stat">
+                        <i class="fa-solid fa-heart"></i>
+                        <h3>EVERY</h3>
+                        <p>DETAIL MATTERS</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- =============== CAR CODE VIDEO SHOWCASE =============== -->
+<section class="cc-video-showcase" id="studio-videos">
+    <div class="cc-video-container">
+        <div class="cc-video-heading">
+            <span class="cc-video-eyebrow"><i></i> INSIDE THE STUDIO</span>
+            <h2>PRECISION IN <em>MOTION.</em></h2>
+            <p>See the care, craft and attention that go into every Car Code finish.</p>
+        </div>
+
+        <div class="cc-video-grid">
+            <article class="cc-video-card">
+                <div class="cc-video-frame">
+                    <video autoplay muted loop playsinline preload="metadata" controls aria-label="Car detailing process video">
+                        <source src="images/interior-feature.mp4" type="video/mp4">
+                        Your browser does not support HTML video.
+                    </video>
+                    <span class="cc-video-index">01 / DETAILING</span>
+                </div>
+                <div class="cc-video-caption">
+                    <span>THE PROCESS</span>
+                    <h3>EVERY DETAIL MATTERS.</h3>
+                </div>
+            </article>
+
+            <article class="cc-video-card">
+                <div class="cc-video-frame">
+                    <video autoplay muted loop playsinline preload="metadata" controls aria-label="Vehicle paint and protection video">
+                        <source src="images/cd-painting-process.mp4 " type="video/mp4">
+                        Your browser does not support HTML video.
+                    </video>
+                    <span class="cc-video-index">02 / FINISH</span>
+                </div>
+                <div class="cc-video-caption">
+                    <span>THE RESULT</span>
+                    <h3>BUILT TO TURN HEADS.</h3>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- =============== CAR CODE SIGNATURE SERVICES =============== -->
+<section class="cc-signature" id="services">
+
+    <div class="ccs-bg"></div>
+    <div class="ccs-overlay"></div>
+
+    <div class="ccs-inner">
+
+        <!-- Section introduction -->
+        <div class="ccs-intro">
+            <div class="ccs-intro-left">
+                <span class="ccs-kicker"><i></i> PRECISION AUTOMOTIVE CARE</span>
+                <h2>MORE THAN<br>A <em>FINISH.</em></h2>
+            </div>
+
+            <div class="ccs-intro-right">
+                <span class="ccs-outline-number">CC / 07</span>
+                <p>
+                    From advanced paint protection to meticulous interior care,
+                    every service is designed to bring out the best in your car.
+                </p>
+                <a href="contact.html" class="ccs-intro-link">
+                    FIND YOUR SERVICE <i class="fa-solid fa-arrow-down"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- Featured service -->
+        <div class="ccs-feature">
+            <div class="ccs-feature-photo">
+                <img
+                    src="images/banner.jpg"
+                    alt="Premium sports car exterior"
+                    loading="lazy">
+                <span class="ccs-photo-label">SIGNATURE CARE / 01</span>
+            </div>
+
+            <div class="ccs-feature-copy">
+                <span class="ccs-red-label">THE EXTERIOR COLLECTION</span>
+                <h3>PROTECT<br>THE <em>PERFECT.</em></h3>
+                <p>
+                    Refine your vehicle's appearance with specialised coating
+                    solutions that focus on gloss, finish and paint care.
+                </p>
+                <a href="#ccs-exterior" class="ccs-button">
+                    EXPLORE EXTERIOR CARE
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- Exterior services -->
+        <div class="ccs-group-heading" id="ccs-exterior">
+            <div>
+                <span class="ccs-kicker"><i></i> 01 — EXTERIOR PROTECTION</span>
+                <h3>THE <em>SHINE</em> SERIES</h3>
+            </div>
+            <span class="ccs-group-note">SURFACE CARE / PAINT FINISH</span>
+        </div>
+
+        <div class="ccs-card-grid">
+
+            <a href="contact.html" class="ccs-card" id="polymer">
+                <div class="ccs-card-photo">
+                    <img src="images/polymer.png"
+                         alt="Car being professionally washed" loading="lazy">
+                    <span class="ccs-card-number">01</span>
+                    <span class="ccs-card-icon"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                </div>
+                <div class="ccs-card-copy">
+                    <span>PAINT CARE</span>
+                    <h4>Polymer Coating</h4>
+                    <p>A smooth, glossy finish with added surface care.</p>
+                </div>
+            </a>
+
+            <a href="contact.html" class="ccs-card" id="ceramic">
+                <div class="ccs-card-photo">
+                    <img src="images/ceramic.png"
+                         alt="Luxury vehicle with polished paintwork" loading="lazy">
+                    <span class="ccs-card-number">02</span>
+                    <span class="ccs-card-icon"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                </div>
+                <div class="ccs-card-copy">
+                    <span>ADVANCED PROTECTION</span>
+                    <h4>Ceramic Coating</h4>
+                    <p>Enhance gloss with a dedicated paint protection treatment.</p>
+                </div>
+            </a>
+
+            <a href="contact.html" class="ccs-card" id="graphene">
+                <div class="ccs-card-photo">
+                    <img src="images/graphene.png"
+                         alt="Premium sports car detailing" loading="lazy">
+                    <span class="ccs-card-number">03</span>
+                    <span class="ccs-card-icon"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                </div>
+                <div class="ccs-card-copy">
+                    <span>MODERN SURFACE CARE</span>
+                    <h4>Graphene Coating</h4>
+                    <p>A modern coating option for a refined exterior finish.</p>
+                </div>
+            </a>
+
+            <a href="contact.html" class="ccs-card" id="boron">
+                <div class="ccs-card-photo">
+                    <img src="images/Boron Graphene Coating.png"
+                         alt="Glossy performance car" loading="lazy">
+                    <span class="ccs-card-number">04</span>
+                    <span class="ccs-card-icon"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                </div>
+                <div class="ccs-card-copy">
+                    <span>SPECIALISED TREATMENT</span>
+                    <h4>Boron Graphene Coating</h4>
+                    <p>Specialised coating care for a sleek, polished appearance.</p>
+                </div>
+            </a>
+
+        </div>
+
+        <!-- Divider -->
+        <div class="ccs-divider">
+            <span></span>
+            <span>BEYOND THE EXTERIOR</span>
+            <span></span>
+        </div>
+
+        <!-- Interior and maintenance services -->
+        <div class="ccs-group-heading">
+            <div>
+                <span class="ccs-kicker"><i></i> 02 — COMPLETE VEHICLE CARE</span>
+                <h3>DETAILS THAT <em>MATTER.</em></h3>
+            </div>
+            <span class="ccs-group-note">INSIDE / OUT / UNDERNEATH</span>
+        </div>
+
+        <div class="ccs-wide-grid">
+
+            <a href="contact.html" class="ccs-wide-card" id="interior">
+                <img src="images/Car Interior Detailing.png"
+                     alt="Premium vehicle interior" loading="lazy">
+                <span class="ccs-wide-overlay"></span>
+                <span class="ccs-wide-number">05 / INTERIOR</span>
+                <div class="ccs-wide-copy">
+                    <h4>Interior <em>Detailing</em></h4>
+                    <p>Refresh your cabin, surfaces and everyday touchpoints.</p>
+                    <span class="ccs-wide-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+            </a>
+
+            <a href="contact.html" class="ccs-wide-card" id="underbody">
+                <img src="images/Underbody Coating.png"
+                     alt="Automotive workshop equipment" loading="lazy">
+                <span class="ccs-wide-overlay"></span>
+                <span class="ccs-wide-number">06 / UNDERBODY</span>
+                <div class="ccs-wide-copy">
+                    <h4>Underbody <em>Coating</em></h4>
+                    <p>Vehicle-specific treatment for underbody care.</p>
+                    <span class="ccs-wide-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+            </a>
+
+            <a href="contact.html" class="ccs-wide-card" id="painting">
+                <img src="images/Car Denting & Painting.png"
+                     alt="Automotive repair workshop" loading="lazy">
+                <span class="ccs-wide-overlay"></span>
+                <span class="ccs-wide-number">07 / BODYWORK</span>
+                <div class="ccs-wide-copy">
+                    <h4>Denting &amp; <em>Painting</em></h4>
+                    <p>Restore your vehicle's look with bodywork and paint care.</p>
+                    <span class="ccs-wide-arrow"><i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+            </a>
+
+        </div>
+
+        <!-- Closing CTA -->
+        <div class="ccs-end">
+            <div>
+                <span class="ccs-kicker"><i></i> YOUR CAR. YOUR STANDARD.</span>
+                <h3>READY FOR A <em>NEW LOOK?</em></h3>
+            </div>
+            <a href="contact.html" class="ccs-button">
+                TALK TO CAR CODE <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+
+    </div>
+</section>
+
+
+
+<!-- =============== CAR CODE CUSTOMER REVIEWS =============== -->
+<!-- ================= CUSTOMER REVIEWS ================= -->
+<section class="cc-testimonials" id="reviews">
+
+    <div class="cc-testimonials__background"></div>
+   
+
+    <div class="cc-testimonials__container">
+
+        <!-- CENTERED HEADING -->
+        <header class="cc-testimonials__heading">
+
+            <div class="cc-testimonials__eyebrow">
+                <span></span>
+                CUSTOMER STORIES
+                <span></span>
+            </div>
+
+            <h2>
+                WHAT OUR CUSTOMERS
+                <span>SAY ABOUT US.</span>
+            </h2>
+
+            <p>
+                Great cars deserve exceptional care. Discover the experiences
+                of customers who trust Car Code with their vehicles.
+            </p>
+
+            <div class="cc-testimonials__rating">
+                <strong>5.0</strong>
+                <span class="cc-testimonials__rating-stars">★★★★★</span>
+                <span class="cc-testimonials__rating-label">
+                    Customer satisfaction
+                </span>
+            </div>
+
+        </header>
+
+        <!-- CONTINUOUS REVIEW MARQUEE -->
+        <div class="cc-testimonials__viewport"
+             aria-label="Customer testimonials">
+
+            <div class="cc-testimonials__marquee" id="ccReviewMarquee">
+
+                <!-- ORIGINAL REVIEW SET -->
+                <div class="cc-testimonials__track">
+
+                    <article class="cc-review-card">
+                        <div class="cc-review-card__top">
+                            <span class="cc-review-card__quote">“</span>
+                            <span class="cc-review-card__label">01</span>
+                        </div>
+
+                        <div class="cc-review-card__stars">★★★★★</div>
+
+                        <p class="cc-review-card__text">
+                            The attention to detail was impressive.
+                            My car looks incredible, and the entire
+                            experience was smooth and professional.
+                        </p>
+
+                        <div class="cc-review-card__author">
+                            <div class="cc-review-card__avatar">A</div>
+                            <div>
+                                <h3>Arjun M.</h3>
+                                <span>Car detailing customer</span>
+                            </div>
+                            <span class="cc-review-card__verified">✓</span>
+                        </div>
+                    </article>
+
+                    <article class="cc-review-card">
+                        <div class="cc-review-card__top">
+                            <span class="cc-review-card__quote">“</span>
+                            <span class="cc-review-card__label">02</span>
+                        </div>
+
+                        <div class="cc-review-card__stars">★★★★★</div>
+
+                        <p class="cc-review-card__text">
+                            Excellent service and a beautiful finish.
+                            The team took great care of my vehicle and
+                            delivered a fantastic result.
+                        </p>
+
+                        <div class="cc-review-card__author">
+                            <div class="cc-review-card__avatar">N</div>
+                            <div>
+                                <h3>Nikhil R.</h3>
+                                <span>Vehicle care customer</span>
+                            </div>
+                            <span class="cc-review-card__verified">✓</span>
+                        </div>
+                    </article>
+
+                    <article class="cc-review-card">
+                        <div class="cc-review-card__top">
+                            <span class="cc-review-card__quote">“</span>
+                            <span class="cc-review-card__label">03</span>
+                        </div>
+
+                        <div class="cc-review-card__stars">★★★★★</div>
+
+                        <p class="cc-review-card__text">
+                            Professional staff, quality work, and a
+                            clean finish. I really appreciated the care
+                            given to every small detail.
+                        </p>
+
+                        <div class="cc-review-card__author">
+                            <div class="cc-review-card__avatar">S</div>
+                            <div>
+                                <h3>Sarah K.</h3>
+                                <span>Car care customer</span>
+                            </div>
+                            <span class="cc-review-card__verified">✓</span>
+                        </div>
+                    </article>
+
+                    <article class="cc-review-card">
+                        <div class="cc-review-card__top">
+                            <span class="cc-review-card__quote">“</span>
+                            <span class="cc-review-card__label">04</span>
+                        </div>
+
+                        <div class="cc-review-card__stars">★★★★★</div>
+
+                        <p class="cc-review-card__text">
+                            A great experience from beginning to end.
+                            The service was organised, and the finish
+                            looked fantastic.
+                        </p>
+
+                        <div class="cc-review-card__author">
+                            <div class="cc-review-card__avatar">R</div>
+                            <div>
+                                <h3>Rahul P.</h3>
+                                <span>Auto detailing customer</span>
+                            </div>
+                            <span class="cc-review-card__verified">✓</span>
+                        </div>
+                    </article>
+
+                </div>
+
+                <!-- JavaScript automatically duplicates the reviews here -->
+
+            </div>
+
+        </div>
+
+        <div class="cc-testimonials__bottom">
+            <span class="cc-testimonials__bottom-line"></span>
+            <p>YOUR TRUST. OUR COMMITMENT.</p>
+            <span class="cc-testimonials__bottom-line"></span>
+        </div>
+
+    </div>
+</section>
+
+
+
+<!-- =============== CAR CODE GALLERY =============== -->
+<section class="cc-editorial" id="gallery">
+
+  <div class="cc-editorial__heading">
+    <div>
+      <span class="cc-editorial__eyebrow">CAR CODE / THE GALLERY</span>
+      <h2>DESIGNED TO <span>IMPRESS.</span></h2>
+    </div>
+    <p>Cars, bikes, SUVs and machines built to stand out.</p>
+  </div>
+
+  <div class="cc-editorial__viewport" id="ccEditorialViewport">
+    <div class="cc-editorial__track" id="ccEditorialTrack">
+
+      <!-- SLIDE 1: SPORTS & LUXURY CARS -->
+      <article class="cc-editorial__slide">
+
+        <a href="images/gallery1.png"
+           class="cc-editorial__panel cc-editorial__main"
+           data-editorial-image>
+          <img src="images/gallery1.png" alt="Luxury sports car" loading="lazy">
+          <span class="cc-editorial__index">CAR CODE / 01</span>
+          <div class="cc-editorial__image-title">
+            <span>STYLE / POWER / PERFORMANCE</span>
+            <h3>BUILT FOR<br><em>EXCELLENCE.</em></h3>
+          </div>
+        </a>
+
+        <div class="cc-editorial__right">
+          <a href="images/gallery2.png"
+             class="cc-editorial__panel cc-editorial__top"
+             data-editorial-image>
+            <img src="images/gallery2.png" alt="Premium luxury car" loading="lazy">
+            <span class="cc-editorial__small-label">02 / LUXURY</span>
+            <span class="cc-editorial__plus">↗</span>
+          </a>
+
+          <a href="images/gallery3.png"
+             class="cc-editorial__panel cc-editorial__small"
+             data-editorial-image>
+            <img src="images/gallery3.png" alt="Performance sports car" loading="lazy">
+            <span class="cc-editorial__small-label">03 / PERFORMANCE</span>
+            <span class="cc-editorial__plus">↗</span>
+          </a>
+        </div>
+
+      </article>
+
+      <!-- SLIDE 2: BIKES -->
+      <article class="cc-editorial__slide">
+
+        <a href="images/gallery5.png"
+           class="cc-editorial__panel cc-editorial__main"
+           data-editorial-image>
+          <img src="images/gallery4.png" alt="Premium motorcycle" loading="lazy">
+          <span class="cc-editorial__index">CAR CODE / 04</span>
+          <div class="cc-editorial__image-title">
+            <span>FREEDOM / SPEED / CONTROL</span>
+            <h3>RIDE WITH<br><em>ATTITUDE.</em></h3>
+          </div>
+        </a>
+
+        <div class="cc-editorial__right">
+          <a href="images/gallery5.png"
+             class="cc-editorial__panel cc-editorial__top"
+             data-editorial-image>
+            <img src="images/gallery5.png" alt="Sport motorcycle detail" loading="lazy">
+            <span class="cc-editorial__small-label">05 / TWO WHEELS</span>
+            <span class="cc-editorial__plus">↗</span>
+          </a>
+
+          <a href="images/gallery6.png"
+             class="cc-editorial__panel cc-editorial__small"
+             data-editorial-image>
+            <img src="images/gallery6.png" alt="Motorcycle in a studio" loading="lazy">
+            <span class="cc-editorial__small-label">06 / MOTORCYCLES</span>
+            <span class="cc-editorial__plus">↗</span>
+          </a>
+        </div>
+
+      </article>
+
+      <!-- SLIDE 3: GYPSY & OFF-ROAD VEHICLES -->
+      <article class="cc-editorial__slide">
+
+        <a href="images/gallery7.png"
+           class="cc-editorial__panel cc-editorial__main"
+           data-editorial-image>
+          <img src="images/gallery7.png" alt="Gypsy-style off-road vehicle" loading="lazy">
+          <span class="cc-editorial__index">CAR CODE / 07</span>
+          <div class="cc-editorial__image-title">
+            <span>ADVENTURE / GRIT / CHARACTER</span>
+            <h3>OWN THE<br><em>WILD.</em></h3>
+          </div>
+        </a>
+
+        <div class="cc-editorial__right">
+          <a href="images/gallery8.png"
+             class="cc-editorial__panel cc-editorial__top"
+             data-editorial-image>
+            <img src="images/gallery8.png" alt="Off-road SUV" loading="lazy">
+            <span class="cc-editorial__small-label">08 / OFF-ROAD</span>
+            <span class="cc-editorial__plus">↗</span>
+          </a>
+
+          <a href="images/gallery9.png"
+             class="cc-editorial__panel cc-editorial__small"
+             data-editorial-image>
+            <img src="images/gallery9.png" alt="Rugged four-wheel-drive vehicle" loading="lazy">
+            <span class="cc-editorial__small-label">09 / ADVENTURE</span>
+            <span class="cc-editorial__plus">↗</span>
+          </a>
+        </div>
+
+      </article>
+
+      <!-- SLIDE 4: DETAILING & FINISHES -->
+      <article class="cc-editorial__slide">
+
+        <a href="images/gallery10.png"
+           class="cc-editorial__panel cc-editorial__main"
+           data-editorial-image>
+          <img src="images/gallery10.png" alt="Professionally detailed premium car" loading="lazy">
+          <span class="cc-editorial__index">CAR CODE / 10</span>
+          <div class="cc-editorial__image-title">
+            <span>DETAIL / PROTECT / REFINE</span>
+            <h3>PERFECTION<br><em>IN EVERY DETAIL.</em></h3>
+          </div>
+        </a>
+
+        <div class="cc-editorial__right">
+          <a href="images/gallery11.png"
+             class="cc-editorial__panel cc-editorial__top"
+             data-editorial-image>
+            <img src="images/gallery11.png" alt="Car paint polishing" loading="lazy">
+            <span class="cc-editorial__small-label">11 / DETAILING</span>
+            <span class="cc-editorial__plus">↗</span>
+          </a>
+
+          <a href="images/gallery12.png"
+             class="cc-editorial__panel cc-editorial__small"
+             data-editorial-image>
+            <img src="images/gallery12.png" alt="Glossy automotive finish" loading="lazy">
+            <span class="cc-editorial__small-label">12 / FINISH</span>
+            <span class="cc-editorial__plus">↗</span>
+          </a>
+        </div>
+
+      </article>
+
+    </div>
+  </div>
+
+  <!-- SLIDE CONTROLS -->
+  <div class="cc-editorial__controls">
+    <span class="cc-editorial__progress-label">
+      COLLECTION
+      <b id="ccEditorialCurrent">01</b>
+      <span class="cc-editorial__progress-separator">/</span>
+      <span id="ccEditorialTotal">04</span>
+    </span>
+
+    <div class="cc-editorial__progress">
+      <span id="ccEditorialProgress"></span>
+    </div>
+
+    <div class="cc-editorial__buttons">
+      <button type="button" id="ccEditorialPrev"
+              aria-label="Previous gallery slide">←</button>
+      <button type="button" id="ccEditorialNext"
+              aria-label="Next gallery slide">→</button>
+    </div>
+  </div>
+
+</section>
+
+<!-- IMAGE LIGHTBOX -->
+<div class="cc-editorial__lightbox" id="ccEditorialLightbox" aria-hidden="true">
+  <button type="button" class="cc-editorial__lightbox-close"
+          aria-label="Close image">×</button>
+  <button type="button" class="cc-editorial__lightbox-prev"
+          aria-label="Previous image">‹</button>
+  <img id="ccEditorialLightboxImage" src="" alt="Gallery image preview">
+  <button type="button" class="cc-editorial__lightbox-next"
+          aria-label="Next image">›</button>
+  <span id="ccEditorialLightboxCount"></span>
+</div>
+
+
+<!-- CONTACT SECTION -->
+<section class="cc-contact" id="contact">
+    <div class="cc-contact-container">
+
+        <!-- Section Heading -->
+        <div class="cc-contact-heading">
+            <span class="cc-contact-label">GET IN TOUCH</span>
+            <h2>Let's Talk <span>Cars.</span></h2>
+            <p>
+                Your vehicle deserves the best.
+                Connect with our team for premium automotive care.
+            </p>
+        </div>
+
+        <div class="cc-contact-grid">
+
+            <!-- Left: Contact Information -->
+            <div class="cc-contact-info">
+
+                <div class="cc-contact-intro">
+                    <span class="cc-contact-number">01 / CONTACT</span>
+                    <h3>We're here to help.</h3>
+                    <p>
+                        Have questions about our services?
+                        Reach out to us directly or visit our studio.
+                    </p>
+                </div>
+
+                <a href="tel:+91 7306664148" class="cc-contact-item">
+                    <span class="cc-contact-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </span>
+                    <span class="cc-contact-detail">
+                        <small>CALL US</small>
+                        <strong>+91  7306664148</strong>
+                    </span>
+                    <i class="fas fa-arrow-up-right-from-square cc-contact-arrow"></i>
+                </a>
+
+                <a href="https://wa.me/917306664148"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="cc-contact-item">
+                    <span class="cc-contact-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </span>
+                    <span class="cc-contact-detail">
+                        <small>WHATSAPP</small>
+                        <strong>Chat with our team</strong>
+                    </span>
+                    <i class="fas fa-arrow-up-right-from-square cc-contact-arrow"></i>
+                </a>
+
+                <a href="mailto:Washonrush@gmail.com" class="cc-contact-item">
+                    <span class="cc-contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </span>
+                    <span class="cc-contact-detail">
+                        <small>EMAIL US</small>
+                        <strong>Washonrush@gmail.com</strong>
+                    </span>
+                    <i class="fas fa-arrow-up-right-from-square cc-contact-arrow"></i>
+                </a>
+
+                <div class="cc-contact-item cc-contact-address">
+                    <span class="cc-contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </span>
+                    <span class="cc-contact-detail">
+                        <small>VISIT OUR STUDIO</small>
+                        <strong>Nagathan padam, kunnath palam, pantheeran kavu, Kozhikode</strong>
+                    </span>
+                </div>
+
+            </div>
+
+            <!-- Right: Image and Visit Details -->
+            <div class="cc-contact-visual">
+
+                <img
+                    src="images/contact-studio.png"
+                    alt="Premium automotive detailing studio"
+                    loading="lazy"
+                >
+
+                <div class="cc-contact-image-overlay"></div>
+
+              <div class="cc-contact-visual-content">
+    <span>YOUR CAR. OUR PASSION.</span>
+    <h3>Experience automotive care differently.</h3>
+
+    <a
+        href="https://maps.google.com/?q=Car+Code+Auto+Studio"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="cc-contact-map-link">
+        GET DIRECTIONS
+        <i class="fas fa-arrow-up-right-from-square"></i>
+    </a>
+</div>
+
+<div class="cc-contact-map">
+    <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3913.4830774809334!2d75.83230007452273!3d11.225830650744642!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba65b8c00320713%3A0x2b135325035f217!2s*2A%20Car%20Code%20Auto%20Studio!5e0!3m2!1sen!2sin!4v1792152024481!5m2!1sen!2sin"
+        width="100%"
+        height="450"
+        style="border: 0;"
+        allowfullscreen
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        title="Car Code Auto Studio location">
+    </iframe>
+</div>
+
+            </div>
+
+        </div>
+
+        
+    </div>
+</section>
+
+
+</main>
+
+
+<!-- =============== COMPLETELY NEW FOOTER =============== -->
+
+<footer class="footer">
+
+   
+
+    <div class="footer-main">
+
+        <div class="footer-brand-block">
+            <a class="footer-logo" href="index.html">
+                <img src="images/car-code-logo-white.png" alt="Car Code">
+            </a>
+
+            <p>Care for the car you love.<br>Precision in every finish.</p>
+
+            <div class="footer-socials">
+                <a href="https://www.instagram.com/carcodeautostudio/?hl=en" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=61594338495626" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+               <a href="https://wa.me/917306664148"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Chat with us on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+</a>
+            </div>
+        </div>
+
+        <div class="footer-column">
+            <h3>EXPLORE</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+           
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>OUR SERVICES</h3>
+            <a href="polymercoating.html">Polymer Coating</a>
+            <a href="ceramic-coating.html">Ceramic Coating</a>
+            <a href="graphene-coating.html">Graphene Coating</a>
+            <a href="interior-detailing.html">Interior Detailing</a>
+            <a href="car-denting-painting.html">Denting &amp; Painting</a>
+        </div>
+
+        <div class="footer-contact">
+            <h3>LET'S CONNECT</h3>
+
+            <p>
+                Have a question about your car's finish?
+                Our team is ready to help you choose the right care.
+            </p>
+
+            <a class="footer-contact-link" href="contact.html">
+                CONTACT CAR CODE <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+           <span class="footer-note">
+    <i class="fa-solid fa-location-dot"></i>
+    Nagathan Padam, Kunnathupalam, Pantheeramkavu,
+    Kozhikode, Kerala – 673019
+</span>
+        </div>
+
+    </div>
+
+    
+<div class="footer-bottom">
+    <span>
+        © 2026 <a href="https://loontechnologies.in/"
+        target="_blank" rel="noopener noreferrer">
+        LOON TECHNOLOGIES.</a> ALL RIGHTS RESERVED.
+    </span>
+
+    <span>DETAIL. PROTECT. DRIVE.</span>
+
+    <a href="#siteHeader">BACK TO TOP ↑</a>
+</div>
+
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

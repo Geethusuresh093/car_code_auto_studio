@@ -1,0 +1,923 @@
+/* CAR CODE ABOUT PAGE — uses the same Barlow Condensed + DM Sans fonts and red/black palette as index */
+.cc-about-page {
+    background: #08090b;
+    color: #fff;
+    overflow: hidden;
+    font-family: "DM Sans", sans-serif
+}
+
+.cc-about-page * {
+    box-sizing: border-box
+}
+
+.cc-about-page img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover
+}
+
+.cc-about-page em {
+    font-style: normal;
+    color: #f22935
+}
+
+.cc-about-page a {
+    text-decoration: none
+}
+
+.ab-hero {
+    height: min(88vh, 900px);
+    min-height: 680px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 140px 8% 95px;
+    isolation: isolate;
+    overflow: hidden;
+    background: #08090b
+}
+
+.ab-hero-photo {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    background: url("images/aboutban.png") center 53%/cover no-repeat;
+    animation: abZoom 16s ease-in-out infinite alternate
+}
+
+.ab-hero-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(90deg, rgba(4, 5, 7, .94) 0%, rgba(4, 5, 7, .75) 46%, rgba(4, 5, 7, .15) 100%), linear-gradient(0deg, rgba(4, 5, 7, .62), transparent 48%)
+}
+
+.ab-hero-content {
+    max-width: 790px
+}
+
+.ab-kicker {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    color: #c7c7c7;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2.5px
+}
+
+.ab-kicker i {
+    display: inline-block;
+    width: 29px;
+    height: 2px;
+    background: #f22935
+}
+
+.ab-hero h1 {
+    font: 900 clamp(4.7rem, 9.2vw, 8.5rem)/.82 "Barlow Condensed", sans-serif;
+    letter-spacing: -2px;
+    margin: 26px 0
+}
+
+.ab-hero-content>p {
+    max-width: 460px;
+    color: #c6c6c6;
+    font-size: 15px;
+    line-height: 1.9
+}
+
+.ab-hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    flex-wrap: wrap;
+    margin-top: 30px
+}
+
+.ab-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    padding: 17px 20px;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    transition: transform .3s, background .3s, color .3s
+}
+
+.ab-btn-red {
+    background: #f22935;
+    border: 1px solid #f22935;
+    color: #fff
+}
+
+.ab-btn-red:hover {
+    background: #fff;
+    border-color: #fff;
+    color: #111;
+    transform: translateY(-4px)
+}
+
+.ab-link {
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1.2px;
+    color: #fff
+}
+
+.ab-link i {
+    margin-left: 8px;
+    color: #f22935
+}
+
+.ab-hero-bottom {
+    position: absolute;
+    left: 8%;
+    right: 8%;
+    bottom: 27px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    border-top: 1px solid #ffffff32;
+    padding-top: 15px;
+    color: #aaa;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.6px
+}
+
+.ab-section {
+    padding: 105px 8%
+}
+
+.ab-label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #a5a5a5;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px
+}
+
+.ab-label span {
+    color: #f22935
+}
+
+.ab-label i {
+    width: 34px;
+    height: 1px;
+    background: #f22935
+}
+
+.ab-intro-grid {
+    display: grid;
+    grid-template-columns: 1.05fr .95fr;
+    gap: 8%;
+    margin-top: 30px;
+    align-items: start
+}
+
+.ab-intro h2,
+.ab-services h2,
+.ab-approach h2,
+.ab-gallery-heading h2,
+.ab-cta h2 {
+    font: 900 clamp(3.2rem, 6vw, 6rem)/.87 "Barlow Condensed", sans-serif;
+    letter-spacing: -1px;
+    margin: 0
+}
+
+.ab-intro-grid>div {
+    border-left: 1px solid #ffffff25;
+    padding-left: 28px
+}
+
+.ab-intro-grid p {
+    font-size: 15px;
+    line-height: 1.95;
+    color: #a9aaad
+}
+
+.ab-intro-grid .ab-intro-lead {
+    font-size: 19px;
+    line-height: 1.55;
+    color: #fff;
+    margin-bottom: 15px
+}
+
+.ab-underlink {
+    display: inline-flex;
+    align-items: center;
+    gap: 18px;
+    margin-top: 13px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #f22935;
+    font-size: 14px;
+    font-weight: 900;
+    letter-spacing: 1.1px;
+    color: #fff
+}
+
+.ab-underlink i {
+    color: #f22935
+}
+
+.ab-image-mosaic {
+    display: grid;
+    grid-template-columns: 1.35fr 1fr 1fr;
+    gap: 14px;
+    margin-top: 55px
+}
+
+.ab-image-mosaic figure {
+    position: relative;
+    height: 280px;
+    overflow: hidden;
+    margin: 0;
+    background: #141518
+}
+
+.ab-image-mosaic .ab-mosaic-large {
+    height: 390px;
+    grid-row: span 1
+}
+
+.ab-image-mosaic figure:after {
+    content: "";
+    position: absolute;
+    inset: 35% 0 0;
+    background: linear-gradient(transparent, rgba(0, 0, 0, .8))
+}
+
+.ab-image-mosaic img {
+    transition: transform .8s cubic-bezier(.2, .7, .2, 1);
+    filter: saturate(.85)
+}
+
+.ab-image-mosaic figure:hover img {
+    transform: scale(1.07);
+    filter: saturate(1.1)
+}
+
+.ab-image-mosaic figcaption {
+    position: absolute;
+    z-index: 1;
+    left: 20px;
+    right: 20px;
+    bottom: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px
+}
+
+.ab-image-mosaic figcaption span {
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    color: #ddd
+}
+
+.ab-image-mosaic figcaption strong {
+    font: 800 1.8rem "Barlow Condensed", sans-serif
+}
+
+.ab-statement {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #111214
+}
+
+.ab-statement-image {
+    min-height: 650px;
+    overflow: hidden
+}
+
+.ab-statement-image img {
+    transition: transform .9s
+}
+
+.ab-statement-image:hover img {
+    transform: scale(1.04)
+}
+
+.ab-statement-copy {
+    padding: 80px clamp(35px, 7vw, 105px);
+    align-self: center
+}
+
+.ab-statement-copy h2 {
+    font: 900 clamp(3.2rem, 5.5vw, 5.8rem)/.85 "Barlow Condensed", sans-serif;
+    margin: 27px 0
+}
+
+.ab-statement-copy p {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #aaa;
+    max-width: 500px
+}
+
+.ab-signoff {
+    border-top: 1px solid #ffffff25;
+    margin-top: 32px;
+    padding-top: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px
+}
+
+.ab-signoff span {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #888;
+    font-weight: 800
+}
+
+.ab-signoff strong {
+    font: 700 1.5rem "Barlow Condensed", sans-serif;
+    letter-spacing: 1px
+}
+
+.ab-services {
+    background: #0a0b0d
+}
+
+.ab-services-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 30px;
+    margin-bottom: 40px
+}
+
+.ab-services-head h2 {
+    margin-top: 25px
+}
+
+.ab-services-head>p {
+    max-width: 350px;
+    margin: 0 0 5px;
+    color: #a5a5a5;
+    font-size: 15px;
+    line-height: 1.9
+}
+
+.ab-service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px
+}
+
+.ab-service-card {
+    background: #111214;
+    border: 1px solid #ffffff13;
+    transition: transform .35s, border-color .35s;
+    overflow: hidden
+}
+
+.ab-service-card:hover {
+    transform: translateY(-7px);
+    border-color: #f2293580
+}
+
+.ab-service-img {
+    height: 245px;
+    position: relative;
+    overflow: hidden;
+    background: #1b1b1b
+}
+
+.ab-service-img img {
+    transition: transform .7s;
+    filter: saturate(.8)
+}
+
+.ab-service-card:hover .ab-service-img img {
+    transform: scale(1.06);
+    filter: saturate(1.05)
+}
+
+.ab-service-img:after {
+    content: "";
+    position: absolute;
+    inset: 45% 0 0;
+    background: linear-gradient(transparent, rgba(0, 0, 0, .35))
+}
+
+.ab-service-img>span {
+    position: absolute;
+    z-index: 1;
+    top: 15px;
+    left: 16px;
+    font: 800 1.3rem "Barlow Condensed", sans-serif;
+    color: #fff
+}
+
+.ab-service-copy {
+    padding: 23px 22px 25px
+}
+
+.ab-service-copy small {
+    font-size: 8px;
+    letter-spacing: 1.6px;
+    font-weight: 800;
+    color: #f22935
+}
+
+.ab-service-copy h3 {
+    font: 800 1.9rem "Barlow Condensed", sans-serif;
+    margin: 10px 0
+}
+
+.ab-service-copy p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #a5a5a5;
+    min-height: 65px
+}
+
+.ab-service-copy>a {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    border-top: 1px solid #ffffff20;
+    padding-top: 15px;
+    margin-top: 5px;
+    font-size: 8px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    color: #fff
+}
+
+.ab-service-copy>a i {
+    color: #f22935;
+    transition: transform .2s
+}
+
+.ab-service-copy>a:hover i {
+    transform: translateX(5px)
+}
+
+.ab-gallery-band {
+    padding: 95px 0 100px;
+    background: #f1f1ef;
+    color: #111
+}
+
+.ab-gallery-heading {
+    padding: 0 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 25px;
+    margin-bottom: 35px
+}
+
+.ab-gallery-heading .ab-kicker {
+    color: #555
+}
+
+.ab-gallery-heading h2 {
+    margin-top: 22px
+}
+
+.ab-gallery-heading>p {
+    max-width: 320px;
+    color: #656565;
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 0 0 5px
+}
+
+.ab-gallery-strip {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 3px
+}
+
+.ab-gallery-strip figure {
+    position: relative;
+    height: 330px;
+    margin: 0;
+    overflow: hidden;
+    background: #ddd
+}
+
+.ab-gallery-strip figure:after {
+    content: "";
+    position: absolute;
+    inset: 45% 0 0;
+    background: linear-gradient(transparent, rgba(0, 0, 0, .72))
+}
+
+.ab-gallery-strip img {
+    transition: transform .8s;
+    filter: grayscale(20%)
+}
+
+.ab-gallery-strip figure:hover img {
+    transform: scale(1.08);
+    filter: grayscale(0)
+}
+
+.ab-gallery-strip figcaption {
+    position: absolute;
+    z-index: 1;
+    left: 20px;
+    bottom: 18px;
+    color: #fff;
+    font-size: 9px;
+    font-weight: 900;
+    letter-spacing: 1.5px
+}
+
+.ab-approach {
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    gap: 8%;
+    align-items: center
+}
+
+.ab-approach h2 {
+    margin-top: 28px
+}
+
+.ab-approach-copy>p {
+    max-width: 420px;
+    color: #a6a6a6;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-top: 25px
+}
+
+.ab-step {
+    display: grid;
+    grid-template-columns: 42px 1fr 20px;
+    gap: 15px;
+    align-items: start;
+    padding: 23px 0;
+    border-top: 1px solid #ffffff22
+}
+
+.ab-step>span {
+    font: 800 1.4rem "Barlow Condensed", sans-serif;
+    color: #f22935
+}
+
+.ab-step h3 {
+    font-size: 11px;
+    letter-spacing: 1.4px;
+    font-weight: 900;
+    margin: 3px 0 7px
+}
+
+.ab-step p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #999;
+    margin: 0
+}
+
+.ab-step>i {
+    font-size: 12px;
+    color: #f22935;
+    margin-top: 5px
+}
+
+.ab-cta {
+    padding: 75px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    background: radial-gradient(ellipse at 85% 30%, rgba(242, 41, 53, .16), transparent 42%), #111214;
+    border-top: 1px solid #ffffff14
+}
+
+.ab-cta h2 {
+    margin-top: 20px
+}
+
+.ab-reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity .75s ease, transform .75s ease
+}
+
+.ab-reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0)
+}
+
+@keyframes abZoom {
+    from {
+        transform: scale(1.02)
+    }
+
+    to {
+        transform: scale(1.1)
+    }
+}
+
+@media(max-width:1000px) {
+    .ab-service-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+    }
+
+    .ab-statement {
+        grid-template-columns: 1fr 1fr
+    }
+
+    .ab-statement-image {
+        min-height: 550px
+    }
+
+    .ab-image-mosaic .ab-mosaic-large {
+        height: 330px
+    }
+
+    .ab-image-mosaic figure {
+        height: 250px
+    }
+}
+
+@media(max-width:780px) {
+    .ab-hero {
+        min-height: 650px;
+        height: auto;
+        padding: 145px 6% 100px
+    }
+
+    .ab-hero-overlay {
+        background: linear-gradient(90deg, rgba(4, 5, 7, .92), rgba(4, 5, 7, .5)), linear-gradient(0deg, rgba(4, 5, 7, .55), transparent 55%)
+    }
+
+    .ab-hero-bottom {
+        left: 6%;
+        right: 6%
+    }
+
+    .ab-section {
+        padding: 78px 6%
+    }
+
+    .ab-intro-grid {
+        grid-template-columns: 1fr;
+        gap: 25px
+    }
+
+    .ab-intro-grid>div {
+        padding-left: 20px
+    }
+
+    .ab-image-mosaic {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        margin-top: 35px
+    }
+
+    .ab-image-mosaic .ab-mosaic-large {
+        grid-column: 1/-1;
+        height: 360px
+    }
+
+    .ab-image-mosaic figure {
+        height: 230px
+    }
+
+    .ab-statement {
+        grid-template-columns: 1fr
+    }
+
+    .ab-statement-image {
+        min-height: 0;
+        height: 60vw;
+        max-height: 480px
+    }
+
+    .ab-statement-copy {
+        padding: 65px 6%
+    }
+
+    .ab-services-head,
+    .ab-gallery-heading {
+        align-items: flex-start;
+        flex-direction: column
+    }
+
+    .ab-services-head {
+        margin-bottom: 30px
+    }
+
+    .ab-gallery-heading {
+        padding: 0 6%
+    }
+
+    .ab-gallery-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+    }
+
+    .ab-gallery-strip figure {
+        height: 280px
+    }
+
+    .ab-approach {
+        grid-template-columns: 1fr;
+        gap: 35px
+    }
+
+    .ab-cta {
+        padding: 60px 6%;
+        align-items: flex-start;
+        flex-direction: column
+    }
+}
+
+@media(max-width:480px) {
+    .ab-hero {
+        min-height: 610px;
+        padding-top: 130px
+    }
+
+    .ab-hero h1 {
+        font-size: clamp(3.8rem, 15vw, 5.4rem);
+        letter-spacing: -1px
+    }
+
+    .ab-hero-content>p {
+        font-size: 13px
+    }
+
+    .ab-hero-buttons {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 20px
+    }
+
+    .ab-hero-bottom {
+        font-size: 7px;
+        letter-spacing: 1px
+    }
+
+    .ab-intro h2,
+    .ab-services h2,
+    .ab-approach h2 {
+        font-size: 3.3rem
+    }
+
+    .ab-image-mosaic .ab-mosaic-large {
+        height: 290px
+    }
+
+    .ab-image-mosaic figure {
+        height: 180px
+    }
+
+    .ab-image-mosaic figcaption {
+        left: 12px;
+        bottom: 12px
+    }
+
+    .ab-image-mosaic figcaption strong {
+        font-size: 1.4rem
+    }
+
+    .ab-service-grid {
+        grid-template-columns: 1fr;
+        gap: 14px
+    }
+
+    .ab-service-img {
+        height: 250px
+    }
+
+    .ab-service-copy p {
+        min-height: 0
+    }
+
+    .ab-gallery-strip figure {
+        height: 220px
+    }
+
+    .ab-cta h2 {
+        font-size: 3.3rem
+    }
+
+    .ab-btn {
+        font-size: 9px
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    .ab-hero-photo {
+        animation: none
+    }
+
+    .ab-reveal {
+        opacity: 1;
+        transform: none;
+        transition: none
+    }
+
+    *,
+    *:before,
+    *:after {
+        scroll-behavior: auto !important
+    }
+}
+/* ========== MATCH ABOUT PAGE WITH INDEX ALIGNMENT ========== */
+
+:root {
+    --cc-page-gutter: 6.5%;
+}
+
+/* About hero content and bottom labels */
+.ab-hero {
+    padding-left: var(--cc-page-gutter);
+    padding-right: var(--cc-page-gutter);
+}
+
+.ab-hero-bottom {
+    left: var(--cc-page-gutter);
+    right: var(--cc-page-gutter);
+}
+
+/* Main About sections */
+.ab-section {
+    padding-left: var(--cc-page-gutter);
+    padding-right: var(--cc-page-gutter);
+}
+
+/* Gallery heading alignment */
+.ab-gallery-heading {
+    padding-left: var(--cc-page-gutter);
+    padding-right: var(--cc-page-gutter);
+}
+
+/* Statement section: align text with the same page gutter */
+.ab-statement-copy {
+    padding-left: var(--cc-page-gutter);
+    padding-right: var(--cc-page-gutter);
+}
+
+/* Bottom call-to-action alignment */
+.ab-cta {
+    padding-left: var(--cc-page-gutter);
+    padding-right: var(--cc-page-gutter);
+}
+
+/* Responsive alignment */
+@media (max-width: 780px) {
+    .ab-hero {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+    .ab-hero-bottom {
+        left: 6%;
+        right: 6%;
+    }
+
+    .ab-section {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+    .ab-gallery-heading {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+    .ab-statement-copy {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+    .ab-cta {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+}
+
+@media (max-width: 480px) {
+    .ab-hero,
+    .ab-section,
+    .ab-gallery-heading,
+    .ab-cta {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .ab-hero-bottom {
+        left: 5%;
+        right: 5%;
+    }
+
+    .ab-statement-copy {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+}

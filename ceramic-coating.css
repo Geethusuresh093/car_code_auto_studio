@@ -1,0 +1,1620 @@
+
+/* =========================================
+   CAR CODE / CERAMIC COATING
+   PREMIUM EDITORIAL DESIGN
+========================================= */
+
+:root {
+    --cc-red: #f22935;
+    --cc-black: #08090b;
+    --cc-white: #f5f5f5;
+    --cc-grey: #a7a7ad;
+    --cc-gutter: 6.5%;
+    --cc-heading: "Barlow Condensed", sans-serif;
+    --cc-body: "DM Sans", sans-serif;
+}
+
+.ceramic-page {
+    overflow: hidden;
+    background: var(--cc-black);
+    color: var(--cc-white);
+    font-family: var(--cc-body);
+}
+
+.ceramic-page *,
+.ceramic-page *::before,
+.ceramic-page *::after {
+    box-sizing: border-box;
+}
+
+.ceramic-page img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.ceramic-page figure,
+.ceramic-page h1,
+.ceramic-page h2,
+.ceramic-page h3,
+.ceramic-page p {
+    margin-top: 0;
+}
+
+.ceramic-page a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+.ceramic-page h1,
+.ceramic-page h2,
+.ceramic-page h3 {
+    font-family: var(--cc-heading);
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.ceramic-page h2 {
+    margin-bottom: 25px;
+    font-size: clamp(48px, 6.5vw, 94px);
+    line-height: .91;
+    letter-spacing: -.5px;
+}
+
+.ceramic-page h1 em,
+.ceramic-page h2 em {
+    color: var(--cc-red);
+    font-style: normal;
+}
+
+.ceramic-page p {
+    color: var(--cc-grey);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.ceramic-page .cc-section-pad {
+    padding-right: var(--cc-gutter);
+    padding-left: var(--cc-gutter);
+}
+
+.ceramic-page .cc-eyebrow {
+    display: inline-block;
+    margin-bottom: 23px;
+    color: var(--cc-red);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.ceramic-page .cc-button {
+    display: inline-flex;
+    min-height: 54px;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    padding: 0 23px;
+    border: 1px solid var(--cc-red);
+    background: var(--cc-red);
+    color: #fff;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-decoration: none;
+    transition: background .3s, color .3s, transform .3s;
+}
+
+.ceramic-page .cc-button:hover {
+    transform: translateY(-3px);
+    background: #fff;
+    border-color: #fff;
+    color: var(--cc-black);
+}
+
+.ceramic-page .cc-button i {
+    transition: transform .3s;
+}
+
+.ceramic-page .cc-button:hover i {
+    transform: translateX(5px);
+}
+
+
+/* HERO */
+
+.ceramic-page .cc-hero {
+    position: relative;
+    display: flex;
+    min-height: max(690px, min(940px, 100svh));
+    align-items: flex-end;
+    isolation: isolate;
+    background: #141416;
+}
+
+.ceramic-page .cc-hero-photo,
+.ceramic-page .cc-hero-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+}
+
+.ceramic-page .cc-hero-photo {
+    background: url("images/ceramic-hero.png") center 54% / cover no-repeat;
+    animation: ccHeroZoom 1.4s ease both;
+}
+
+.ceramic-page .cc-hero-overlay {
+    background:
+        linear-gradient(90deg, rgba(8,9,11,.88), rgba(8,9,11,.45) 58%, rgba(8,9,11,.05)),
+        linear-gradient(0deg, rgba(8,9,11,.78), transparent 65%);
+}
+
+.ceramic-page .cc-hero-inner {
+    width: 100%;
+    padding: 190px var(--cc-gutter) 100px;
+}
+
+.ceramic-page .cc-kicker {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-bottom: 48px;
+    color: #eee;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+}
+
+.ceramic-page .cc-kicker i {
+    width: 30px;
+    height: 2px;
+    background: var(--cc-red);
+}
+
+.ceramic-page .cc-hero-pretitle {
+    margin-bottom: 20px;
+    color: #eee;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.ceramic-page .cc-hero h1 {
+    margin-bottom: 48px;
+    font-size: clamp(76px, 11vw, 158px);
+    font-weight: 900;
+    line-height: .78;
+    letter-spacing: -2px;
+}
+
+.ceramic-page .cc-hero h1 em {
+    display: inline-block;
+    margin-top: 12px;
+}
+
+.ceramic-page .cc-hero-bottom {
+    display: flex;
+    max-width: 790px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.ceramic-page .cc-hero-bottom > p {
+    max-width: 370px;
+    margin-bottom: 0;
+    color: #eee;
+}
+
+.ceramic-page .cc-circle-link {
+    display: flex;
+    width: 112px;
+    height: 112px;
+    flex: 0 0 112px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border: 1px solid rgba(255,255,255,.7);
+    border-radius: 50%;
+    color: #fff;
+    font-size: 9px;
+    font-weight: 800;
+    line-height: 1.5;
+    text-align: center;
+    text-decoration: none;
+    transition: background .35s, border .35s, transform .35s;
+}
+
+.ceramic-page .cc-circle-link i {
+    color: var(--cc-red);
+}
+
+.ceramic-page .cc-circle-link:hover {
+    transform: rotate(-7deg);
+    border-color: var(--cc-red);
+    background: var(--cc-red);
+    color: #fff;
+}
+
+.ceramic-page .cc-circle-link:hover i {
+    color: #fff;
+}
+
+.ceramic-page .cc-hero-side {
+    position: absolute;
+    top: 44%;
+    right: 22px;
+    writing-mode: vertical-rl;
+    color: rgba(255,255,255,.72);
+    font-size: 8px;
+    letter-spacing: 2px;
+}
+
+.ceramic-page .cc-hero-count {
+    position: absolute;
+    right: var(--cc-gutter);
+    bottom: 28px;
+    color: #eee;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.ceramic-page .cc-hero-count span {
+    color: var(--cc-red);
+}
+
+
+/* INTRO */
+
+.ceramic-page .cc-intro {
+    padding-top: 135px;
+    padding-bottom: 145px;
+}
+
+.ceramic-page .cc-intro-top {
+    margin-bottom: 65px;
+}
+
+.ceramic-page .cc-intro-top h2 {
+    font-size: clamp(65px, 9vw, 126px);
+}
+
+.ceramic-page .cc-intro-grid {
+    display: grid;
+    grid-template-columns: 1.08fr .72fr;
+    align-items: center;
+    gap: 8%;
+}
+
+.ceramic-page .cc-intro-visual {
+    position: relative;
+    height: 660px;
+    overflow: hidden;
+    background: #18191c;
+}
+
+.ceramic-page .cc-intro-visual img {
+    transition: transform .9s ease;
+}
+
+.ceramic-page .cc-intro-visual:hover img {
+    transform: scale(1.035);
+}
+
+.ceramic-page .cc-image-tag {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    display: flex;
+    justify-content: space-between;
+    padding: 35px 22px 18px;
+    background: linear-gradient(transparent, rgba(0,0,0,.85));
+    color: #fff;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+.ceramic-page .cc-intro-copy {
+    position: relative;
+    padding: 28px 0 0;
+}
+
+.ceramic-page .cc-big-number {
+    display: block;
+    margin-bottom: 22px;
+    color: rgba(255,255,255,.12);
+    font-family: var(--cc-heading);
+    font-size: 100px;
+    font-weight: 800;
+    line-height: .8;
+}
+
+.ceramic-page .cc-intro-lead {
+    margin-bottom: 22px;
+    color: #fff;
+    font-family: var(--cc-heading);
+    font-size: clamp(31px, 3.3vw, 47px);
+    font-weight: 700;
+    line-height: 1.08;
+}
+
+.ceramic-page .cc-intro-copy > p:not(.cc-intro-lead) {
+    margin-bottom: 28px;
+}
+
+.ceramic-page .cc-text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 22px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--cc-red);
+    color: #fff;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-decoration: none;
+}
+
+.ceramic-page .cc-text-link i {
+    color: var(--cc-red);
+    transition: transform .3s;
+}
+
+.ceramic-page .cc-text-link:hover i {
+    transform: translateX(6px);
+}
+
+.ceramic-page .cc-intro-small-photo {
+    position: relative;
+    width: 77%;
+    height: 210px;
+    margin-top: 65px;
+    margin-left: auto;
+    overflow: hidden;
+    background: #191a1c;
+}
+
+.ceramic-page .cc-intro-small-photo span {
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    left: 12px;
+    color: #fff;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+
+/* FULL-WIDTH STATEMENT */
+
+.ceramic-page .cc-statement {
+    position: relative;
+    display: flex;
+    min-height: 660px;
+    align-items: center;
+    isolation: isolate;
+    background: #151518;
+}
+
+.ceramic-page .cc-statement-bg,
+.ceramic-page .cc-statement-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+}
+
+.ceramic-page .cc-statement-bg {
+    background: url("images/ceramic-statement-bg.png") center / cover no-repeat;
+    transition: transform 1s ease;
+}
+
+.ceramic-page .cc-statement:hover .cc-statement-bg {
+    transform: scale(1.025);
+}
+
+.ceramic-page .cc-statement-overlay {
+    background: linear-gradient(90deg, rgba(8,9,11,.91), rgba(8,9,11,.47) 60%, rgba(8,9,11,.08));
+}
+
+.ceramic-page .cc-statement-content {
+    max-width: 920px;
+    padding: 100px var(--cc-gutter);
+}
+
+.ceramic-page .cc-statement-small {
+    margin-bottom: 17px;
+    color: #fff;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.ceramic-page .cc-statement-content h2 {
+    font-size: clamp(75px, 10vw, 145px);
+}
+
+.ceramic-page .cc-statement-desc {
+    max-width: 400px;
+    color: #eee;
+}
+
+.ceramic-page .cc-statement-caption {
+    position: absolute;
+    right: var(--cc-gutter);
+    bottom: 30px;
+    color: #ddd;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+
+/* BENEFIT CARDS */
+
+.ceramic-page .cc-benefits {
+    padding-top: 130px;
+    padding-bottom: 130px;
+    background:
+        radial-gradient(ellipse at 100% 0%, rgba(242,41,53,.08), transparent 38%),
+        #0d0e10;
+}
+
+.ceramic-page .cc-section-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 45px;
+    margin-bottom: 55px;
+}
+
+.ceramic-page .cc-section-heading h2 {
+    margin-bottom: 0;
+}
+
+.ceramic-page .cc-section-heading > p {
+    max-width: 330px;
+    margin-bottom: 8px;
+}
+
+.ceramic-page .cc-benefit-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.ceramic-page .cc-benefit-card {
+    min-width: 0;
+    border: 1px solid rgba(255,255,255,.09);
+    background: #111214;
+    transition: transform .35s, border-color .35s;
+}
+
+.ceramic-page .cc-benefit-card:hover {
+    transform: translateY(-7px);
+    border-color: rgba(242,41,53,.6);
+}
+
+.ceramic-page .cc-benefit-image {
+    position: relative;
+    height: 265px;
+    overflow: hidden;
+    background: #1a1b1d;
+}
+
+.ceramic-page .cc-benefit-image img {
+    transition: transform .7s ease;
+}
+
+.ceramic-page .cc-benefit-card:hover .cc-benefit-image img {
+    transform: scale(1.06);
+}
+
+.ceramic-page .cc-benefit-image > span {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    display: grid;
+    width: 36px;
+    height: 36px;
+    place-items: center;
+    background: var(--cc-red);
+    color: #fff;
+    font-family: var(--cc-heading);
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.ceramic-page .cc-benefit-copy {
+    padding: 24px 18px 26px;
+}
+
+.ceramic-page .cc-benefit-copy h3 {
+    margin-bottom: 12px;
+    font-size: 28px;
+    line-height: 1;
+}
+
+.ceramic-page .cc-benefit-copy p {
+    margin-bottom: 0;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.ceramic-page .cc-note {
+    margin: 24px 0 0;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+/* APPLICATION BACKGROUND */
+
+.ceramic-page .cc-application {
+    position: relative;
+    isolation: isolate;
+    background: #171719;
+}
+
+.ceramic-page .cc-application-bg,
+.ceramic-page .cc-application-shade {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+}
+
+.ceramic-page .cc-application-bg {
+    background: url("images/ceramic-application-bg.png") center / cover no-repeat;
+    background-attachment: fixed;
+}
+
+
+
+.ceramic-page .cc-application-inner {
+    position: relative;
+    display: flex;
+    min-height: 680px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding-top: 120px;
+    padding-bottom: 120px;
+}
+
+.ceramic-page .cc-application-copy {
+    max-width: 780px;
+}
+
+.ceramic-page .cc-application-overline {
+    margin-bottom: 15px;
+    color: #fff;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.ceramic-page .cc-application-copy h2 {
+    font-size: clamp(55px, 7vw, 100px);
+}
+
+.ceramic-page .cc-application-copy > p:not(.cc-application-overline) {
+    max-width: 420px;
+    margin-bottom: 28px;
+    color: #eee;
+}
+
+.ceramic-page .cc-application-number {
+    align-self: flex-end;
+    padding-bottom: 6px;
+    color: rgba(255,255,255,.7);
+    font-size: 9px;
+    letter-spacing: 2px;
+    white-space: nowrap;
+}
+
+
+/* PROCESS */
+
+.ceramic-page .cc-process {
+    padding-top: 135px;
+    padding-bottom: 140px;
+}
+
+.ceramic-page .cc-process-heading {
+    margin-bottom: 75px;
+}
+
+.ceramic-page .cc-process-heading h2 {
+    font-size: clamp(55px, 7.5vw, 105px);
+}
+
+.ceramic-page .cc-process-row {
+    display: grid;
+    grid-template-columns: 1.05fr .95fr;
+    align-items: center;
+    gap: 9%;
+    margin-bottom: 95px;
+}
+
+.ceramic-page .cc-process-row:last-child {
+    margin-bottom: 0;
+}
+
+.ceramic-page .cc-process-row.cc-process-reverse .cc-process-image {
+    order: 2;
+}
+
+.ceramic-page .cc-process-row.cc-process-reverse .cc-process-content {
+    order: 1;
+    padding-left: 0;
+}
+
+.ceramic-page .cc-process-image {
+    position: relative;
+    height: 500px;
+    overflow: hidden;
+    background: #1a1b1d;
+}
+
+.ceramic-page .cc-process-image img {
+    transition: transform .8s ease;
+}
+
+.ceramic-page .cc-process-image:hover img {
+    transform: scale(1.045);
+}
+
+.ceramic-page .cc-photo-index {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    padding: 15px 18px;
+    background: var(--cc-red);
+    color: #fff;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.ceramic-page .cc-process-content {
+    position: relative;
+    padding: 30px 0 30px 15px;
+}
+
+.ceramic-page .cc-process-count {
+    display: block;
+    margin-bottom: 22px;
+    color: rgba(255,255,255,.12);
+    font-family: var(--cc-heading);
+    font-size: 105px;
+    font-weight: 800;
+    line-height: .8;
+}
+
+.ceramic-page .cc-process-content h3 {
+    margin-bottom: 22px;
+    font-size: clamp(43px, 5.5vw, 75px);
+    line-height: .9;
+}
+
+.ceramic-page .cc-process-content p {
+    max-width: 380px;
+}
+
+
+/* VEHICLE SHOWCASE */
+
+.ceramic-page .cc-vehicles {
+    padding-top: 130px;
+    padding-bottom: 140px;
+    background: #101113;
+}
+
+.ceramic-page .cc-vehicles-heading {
+    display: grid;
+    grid-template-columns: 1fr .65fr;
+    align-items: end;
+    gap: 0 45px;
+    margin-bottom: 55px;
+}
+
+.ceramic-page .cc-vehicles-heading .cc-eyebrow {
+    grid-column: 1 / -1;
+}
+
+.ceramic-page .cc-vehicles-heading h2 {
+    margin-bottom: 0;
+    font-size: clamp(55px, 7.5vw, 105px);
+}
+
+.ceramic-page .cc-vehicles-heading > p {
+    max-width: 350px;
+    margin-bottom: 8px;
+}
+
+.ceramic-page .cc-vehicle-grid {
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    grid-template-rows: 340px 340px 390px;
+    gap: 15px;
+}
+
+.ceramic-page .cc-vehicle-card {
+    position: relative;
+    min-width: 0;
+    overflow: hidden;
+    isolation: isolate;
+    background: #1a1b1d;
+}
+
+.ceramic-page .cc-vehicle-card::after {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    background: linear-gradient(0deg, rgba(0,0,0,.86), transparent 72%);
+    content: "";
+}
+
+.ceramic-page .cc-vehicle-card > img {
+    position: absolute;
+    inset: 0;
+    transition: transform .9s ease;
+}
+
+.ceramic-page .cc-vehicle-card:hover > img {
+    transform: scale(1.06);
+}
+
+.ceramic-page .cc-vehicle-tall {
+    grid-row: span 2;
+}
+
+.ceramic-page .cc-vehicle-wide {
+    grid-column: 1 / -1;
+}
+
+.ceramic-page .cc-vehicle-overlay {
+    position: absolute;
+    right: 26px;
+    bottom: 27px;
+    left: 26px;
+    z-index: 1;
+}
+
+.ceramic-page .cc-vehicle-overlay > span {
+    color: #eee;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+.ceramic-page .cc-vehicle-overlay h3 {
+    margin: 13px 0 0;
+    font-size: clamp(35px, 4vw, 57px);
+    line-height: .9;
+}
+
+
+/* IMAGE BAND */
+
+.ceramic-page .cc-image-band {
+    position: relative;
+    display: flex;
+    min-height: 500px;
+    align-items: center;
+    isolation: isolate;
+    background: #151518;
+}
+
+.ceramic-page .cc-image-band-bg,
+.ceramic-page .cc-image-band-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+}
+
+.ceramic-page .cc-image-band-bg {
+    background: url("images/ceramic-reflection-bg.png") center / cover no-repeat;
+    transition: transform 1s ease;
+}
+
+.ceramic-page .cc-image-band:hover .cc-image-band-bg {
+    transform: scale(1.025);
+}
+
+.ceramic-page .cc-image-band-overlay {
+    background: linear-gradient(90deg, rgba(8,9,11,.86), rgba(8,9,11,.24));
+}
+
+.ceramic-page .cc-image-band-content {
+    padding: 100px var(--cc-gutter);
+}
+
+.ceramic-page .cc-image-band-content h2 {
+    font-size: clamp(65px, 9vw, 125px);
+}
+
+
+/* GALLERY */
+
+.ceramic-page .cc-gallery {
+    padding-top: 130px;
+    padding-bottom: 140px;
+}
+
+.ceramic-page .cc-gallery-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 35px;
+    margin-bottom: 45px;
+}
+
+.ceramic-page .cc-gallery-heading h2 {
+    margin-bottom: 0;
+}
+
+.ceramic-page .cc-gallery-heading > p {
+    max-width: 300px;
+    margin-bottom: 8px;
+}
+
+.ceramic-page .cc-gallery-grid {
+    display: grid;
+    grid-template-columns: 1.2fr .8fr .8fr;
+    grid-auto-rows: 270px;
+    gap: 14px;
+}
+
+.ceramic-page .cc-gallery-item {
+    position: relative;
+    display: block;
+    min-width: 0;
+    padding: 0;
+    overflow: hidden;
+    border: 0;
+    background: #1b1c1e;
+    cursor: zoom-in;
+    text-align: left;
+}
+
+.ceramic-page .cc-gallery-item img {
+    transition: transform .65s ease, filter .65s ease;
+}
+
+.ceramic-page .cc-gallery-item:hover img {
+    transform: scale(1.055);
+    filter: brightness(.8);
+}
+
+.ceramic-page .cc-gallery-item > span {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 35px 16px 15px;
+    background: linear-gradient(transparent, rgba(0,0,0,.8));
+    color: #fff;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.ceramic-page .cc-gallery-item > span i {
+    color: var(--cc-red);
+    font-size: 14px;
+}
+
+.ceramic-page .cc-gallery-large {
+    grid-row: span 2;
+}
+
+.ceramic-page .cc-gallery-wide {
+    grid-column: span 2;
+}
+
+
+/* AFTERCARE */
+
+.ceramic-page .cc-aftercare {
+    position: relative;
+    isolation: isolate;
+    background: #111214;
+}
+
+.ceramic-page .cc-aftercare-bg,
+.ceramic-page .cc-aftercare-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+}
+
+.ceramic-page .cc-aftercare-bg {
+    background: url("images/ceramic-aftercare-bg.png") center / cover no-repeat;
+}
+
+
+
+.ceramic-page .cc-aftercare-inner {
+    display: grid;
+    grid-template-columns: 1fr .7fr;
+    align-items: center;
+    gap: 8%;
+    padding-top: 125px;
+    padding-bottom: 125px;
+}
+
+.ceramic-page .cc-aftercare-copy h2 {
+    font-size: clamp(65px, 8vw, 110px);
+}
+
+.ceramic-page .cc-aftercare-copy > p {
+    max-width: 440px;
+    margin-bottom: 28px;
+    color: #eee;
+}
+
+.ceramic-page .cc-aftercare-detail {
+    position: relative;
+    height: 440px;
+    overflow: hidden;
+    background: #191a1c;
+}
+
+.ceramic-page .cc-aftercare-detail > span {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    padding: 35px 15px 15px;
+    background: linear-gradient(transparent, rgba(0,0,0,.85));
+    color: #fff;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+
+/* FINAL CTA */
+
+.ceramic-page .cc-final {
+    position: relative;
+    display: flex;
+    min-height: 660px;
+    align-items: center;
+    isolation: isolate;
+    background: #111;
+}
+
+.ceramic-page .cc-final-bg,
+.ceramic-page .cc-final-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+}
+
+.ceramic-page .cc-final-bg {
+    background: url("images/ceramic-final-bg.png") center / cover no-repeat;
+}
+
+.ceramic-page .cc-final-overlay {
+    background: linear-gradient(90deg, rgba(8,9,11,.95), rgba(8,9,11,.68) 58%, rgba(8,9,11,.18));
+}
+
+.ceramic-page .cc-final-inner {
+    width: 100%;
+    padding-top: 115px;
+    padding-bottom: 115px;
+}
+
+.ceramic-page .cc-final-overline {
+    margin-bottom: 18px;
+    color: #fff;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.ceramic-page .cc-final-inner h2 {
+    font-size: clamp(68px, 9.5vw, 135px);
+}
+
+.ceramic-page .cc-final-description {
+    max-width: 440px;
+    color: #eee;
+}
+
+.ceramic-page .cc-final-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 28px;
+    margin-top: 28px;
+}
+
+.ceramic-page .cc-whatsapp {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #fff;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-decoration: none;
+    transition: color .3s;
+}
+
+.ceramic-page .cc-whatsapp i {
+    color: #25d366;
+    font-size: 21px;
+}
+
+.ceramic-page .cc-whatsapp:hover {
+    color: var(--cc-red);
+}
+
+
+/* SCROLL REVEAL */
+
+.ceramic-page .cc-reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity .75s ease, transform .75s ease;
+}
+
+.ceramic-page .cc-reveal.cc-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@keyframes ccHeroZoom {
+    from { transform: scale(1.07); }
+    to { transform: scale(1); }
+}
+
+
+/* LIGHTBOX */
+
+.cc-lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 65px 6%;
+    background: rgba(4,5,7,.96);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity .3s, visibility .3s;
+}
+
+.cc-lightbox.cc-lightbox-open {
+    opacity: 1;
+    visibility: visible;
+}
+
+.cc-lightbox > img {
+    display: block;
+    max-width: min(100%, 1200px);
+    max-height: 82vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    box-shadow: 0 20px 80px rgba(0,0,0,.4);
+}
+
+.cc-lightbox button {
+    display: grid;
+    width: 46px;
+    height: 46px;
+    flex: 0 0 46px;
+    place-items: center;
+    border: 1px solid rgba(255,255,255,.3);
+    border-radius: 50%;
+    background: rgba(255,255,255,.05);
+    color: #fff;
+    cursor: pointer;
+    transition: background .25s, border-color .25s;
+}
+
+.cc-lightbox button:hover {
+    border-color: var(--cc-red);
+    background: var(--cc-red);
+}
+
+.cc-lightbox .cc-lightbox-close {
+    position: absolute;
+    top: 20px;
+    right: 22px;
+}
+
+.cc-lightbox-counter {
+    position: absolute;
+    bottom: 22px;
+    left: 50%;
+    color: #fff;
+    font-size: 10px;
+    letter-spacing: 2px;
+    transform: translateX(-50%);
+}
+
+
+/* TABLET */
+
+@media (max-width: 1050px) {
+    :root {
+        --cc-gutter: 6%;
+    }
+
+    .ceramic-page .cc-benefit-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .ceramic-page .cc-benefit-image {
+        height: 300px;
+    }
+
+    .ceramic-page .cc-intro-visual {
+        height: 560px;
+    }
+
+    .ceramic-page .cc-process-image {
+        height: 420px;
+    }
+
+    .ceramic-page .cc-vehicle-grid {
+        grid-template-rows: 300px 300px 330px;
+    }
+
+    .ceramic-page .cc-gallery-grid {
+        grid-auto-rows: 230px;
+    }
+}
+
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+    :root {
+        --cc-gutter: 5%;
+    }
+
+    .ceramic-page .cc-section-pad {
+        padding-right: var(--cc-gutter);
+        padding-left: var(--cc-gutter);
+    }
+
+    .ceramic-page .cc-hero {
+        min-height: 760px;
+    }
+
+    .ceramic-page .cc-hero-photo {
+        background-position: 60% center;
+    }
+
+    .ceramic-page .cc-hero-overlay {
+        background:
+            linear-gradient(90deg, rgba(8,9,11,.78), rgba(8,9,11,.35)),
+            linear-gradient(0deg, rgba(8,9,11,.9), transparent 80%);
+    }
+
+    .ceramic-page .cc-hero-inner {
+        padding-top: 155px;
+        padding-bottom: 90px;
+    }
+
+    .ceramic-page .cc-kicker {
+        gap: 9px;
+        margin-bottom: 40px;
+        font-size: 8px;
+    }
+
+    .ceramic-page .cc-hero h1 {
+        margin-bottom: 38px;
+        font-size: clamp(63px, 15vw, 103px);
+        letter-spacing: -1px;
+        line-height: .82;
+    }
+
+    .ceramic-page .cc-hero-bottom {
+        align-items: flex-start;
+        gap: 18px;
+    }
+
+    .ceramic-page .cc-hero-bottom > p {
+        max-width: 245px;
+        font-size: 11px;
+        line-height: 1.8;
+    }
+
+    .ceramic-page .cc-circle-link {
+        width: 80px;
+        height: 80px;
+        flex-basis: 80px;
+        font-size: 7px;
+    }
+
+    .ceramic-page .cc-hero-side {
+        display: none;
+    }
+
+    .ceramic-page .cc-intro {
+        padding-top: 85px;
+        padding-bottom: 90px;
+    }
+
+    .ceramic-page .cc-intro-top {
+        margin-bottom: 35px;
+    }
+
+    .ceramic-page .cc-intro-top h2,
+    .ceramic-page .cc-section-heading h2 {
+        font-size: clamp(48px, 12vw, 75px);
+    }
+
+    .ceramic-page .cc-intro-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+    }
+
+    .ceramic-page .cc-intro-visual {
+        height: 430px;
+    }
+
+    .ceramic-page .cc-intro-copy {
+        padding-top: 12px;
+    }
+
+    .ceramic-page .cc-big-number {
+        font-size: 78px;
+    }
+
+    .ceramic-page .cc-intro-lead {
+        font-size: 36px;
+    }
+
+    .ceramic-page .cc-intro-small-photo {
+        width: 75%;
+        height: 180px;
+        margin-top: 40px;
+    }
+
+    .ceramic-page .cc-statement {
+        min-height: 500px;
+    }
+
+    .ceramic-page .cc-statement-content {
+        padding-top: 80px;
+        padding-bottom: 80px;
+    }
+
+    .ceramic-page .cc-statement-content h2 {
+        font-size: clamp(62px, 14vw, 94px);
+    }
+
+    .ceramic-page .cc-benefits,
+    .ceramic-page .cc-vehicles,
+    .ceramic-page .cc-gallery {
+        padding-top: 85px;
+        padding-bottom: 90px;
+    }
+
+    .ceramic-page .cc-section-heading,
+    .ceramic-page .cc-gallery-heading {
+        display: block;
+        margin-bottom: 35px;
+    }
+
+    .ceramic-page .cc-section-heading > p,
+    .ceramic-page .cc-gallery-heading > p {
+        margin-top: 22px;
+    }
+
+    .ceramic-page .cc-benefit-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .ceramic-page .cc-benefit-image {
+        height: 300px;
+    }
+
+    .ceramic-page .cc-benefit-copy {
+        padding: 22px 20px 25px;
+    }
+
+    .ceramic-page .cc-benefit-copy h3 {
+        font-size: 28px;
+    }
+
+    .ceramic-page .cc-benefit-copy p {
+        font-size: 12px;
+    }
+
+    .ceramic-page .cc-application-bg {
+        background-attachment: scroll;
+    }
+
+    .ceramic-page .cc-application-inner {
+        min-height: 590px;
+        align-items: flex-start;
+        flex-direction: column;
+        justify-content: center;
+        gap: 45px;
+        padding-top: 85px;
+        padding-bottom: 85px;
+    }
+
+    .ceramic-page .cc-application-copy h2 {
+        font-size: clamp(48px, 11vw, 72px);
+    }
+
+    .ceramic-page .cc-application-number {
+        align-self: flex-start;
+    }
+
+    .ceramic-page .cc-process {
+        padding-top: 90px;
+        padding-bottom: 90px;
+    }
+
+    .ceramic-page .cc-process-heading {
+        margin-bottom: 45px;
+    }
+
+    .ceramic-page .cc-process-heading h2 {
+        font-size: clamp(48px, 11vw, 75px);
+    }
+
+    .ceramic-page .cc-process-row,
+    .ceramic-page .cc-process-row.cc-process-reverse {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        margin-bottom: 65px;
+    }
+
+    .ceramic-page .cc-process-row.cc-process-reverse .cc-process-image,
+    .ceramic-page .cc-process-row.cc-process-reverse .cc-process-content {
+        order: initial;
+    }
+
+    .ceramic-page .cc-process-image {
+        height: 360px;
+    }
+
+    .ceramic-page .cc-process-content {
+        padding: 8px 0;
+    }
+
+    .ceramic-page .cc-process-count {
+        margin-bottom: 16px;
+        font-size: 78px;
+    }
+
+    .ceramic-page .cc-process-content h3 {
+        font-size: 53px;
+    }
+
+    .ceramic-page .cc-vehicles-heading {
+        display: block;
+        margin-bottom: 35px;
+    }
+
+    .ceramic-page .cc-vehicles-heading h2 {
+        font-size: clamp(48px, 11vw, 74px);
+    }
+
+    .ceramic-page .cc-vehicles-heading > p {
+        margin-top: 20px;
+    }
+
+    .ceramic-page .cc-vehicle-grid {
+        grid-template-columns: 1fr;
+        grid-template-rows: none;
+        gap: 13px;
+    }
+
+    .ceramic-page .cc-vehicle-card {
+        height: 340px;
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    .ceramic-page .cc-vehicle-tall {
+        height: 440px;
+    }
+
+    .ceramic-page .cc-vehicle-overlay h3 {
+        font-size: 44px;
+    }
+
+    .ceramic-page .cc-image-band {
+        min-height: 420px;
+    }
+
+    .ceramic-page .cc-image-band-content {
+        padding-top: 80px;
+        padding-bottom: 80px;
+    }
+
+    .ceramic-page .cc-image-band-content h2 {
+        font-size: clamp(56px, 13vw, 85px);
+    }
+
+    .ceramic-page .cc-gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-auto-rows: 190px;
+        gap: 9px;
+    }
+
+    .ceramic-page .cc-gallery-large {
+        grid-row: span 2;
+    }
+
+    .ceramic-page .cc-gallery-wide {
+        grid-column: span 2;
+    }
+
+    .ceramic-page .cc-aftercare-inner {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding-top: 85px;
+        padding-bottom: 85px;
+    }
+
+    .ceramic-page .cc-aftercare-copy h2 {
+        font-size: clamp(62px, 13vw, 90px);
+    }
+
+    .ceramic-page .cc-aftercare-detail {
+        height: 350px;
+    }
+
+    .ceramic-page .cc-final {
+        min-height: 590px;
+    }
+
+    .ceramic-page .cc-final-inner {
+        padding-top: 90px;
+        padding-bottom: 90px;
+    }
+
+    .ceramic-page .cc-final-inner h2 {
+        font-size: clamp(58px, 13vw, 92px);
+    }
+
+    .ceramic-page .cc-final-actions {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 22px;
+    }
+
+    .cc-lightbox {
+        gap: 8px;
+        padding: 60px 10px;
+    }
+
+    .cc-lightbox > img {
+        max-width: calc(100vw - 105px);
+        max-height: 72vh;
+    }
+
+    .cc-lightbox button {
+        width: 36px;
+        height: 36px;
+        flex-basis: 36px;
+    }
+
+    .cc-lightbox .cc-lightbox-close {
+        top: 14px;
+        right: 14px;
+    }
+}
+
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    .ceramic-page *,
+    .ceramic-page *::before,
+    .ceramic-page *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+    }
+
+    .ceramic-page .cc-reveal {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+/* ==========================================
+   CERAMIC COATING — WHITE SECTION ACCENTS
+   Add at the bottom of ceramic-coating.css
+   ========================================== */
+
+/* 1. INTRO SECTION */
+.ceramic-page .cc-intro {
+    background: #ffffff;
+    color: #111111;
+}
+
+.ceramic-page .cc-intro h2,
+.ceramic-page .cc-intro .cc-intro-lead {
+    color: #111111;
+}
+
+.ceramic-page .cc-intro p:not(.cc-eyebrow) {
+    color: #555555;
+}
+
+.ceramic-page .cc-intro .cc-big-number {
+    color: #e7e7e7;
+}
+
+.ceramic-page .cc-intro .cc-text-link {
+    color: #111111;
+}
+
+
+/* 2. BENEFITS SECTION */
+.ceramic-page .cc-benefits {
+    background: #ffffff;
+    color: #111111;
+}
+
+.ceramic-page .cc-benefits h2,
+.ceramic-page .cc-benefit-copy h3 {
+    color: #111111;
+}
+
+.ceramic-page .cc-benefits .cc-section-heading > p,
+.ceramic-page .cc-benefit-copy p,
+.ceramic-page .cc-benefits .cc-note {
+    color: #555555;
+}
+
+.ceramic-page .cc-benefit-card {
+    background: #ffffff;
+    border-color: #dedede;
+}
+
+.ceramic-page .cc-benefit-card:hover {
+    border-color: #f22935;
+}
+
+
+/* 3. PROCESS SECTION */
+.ceramic-page .cc-process {
+    background: #f7f7f7;
+    color: #111111;
+}
+
+.ceramic-page .cc-process h2,
+.ceramic-page .cc-process-content h3 {
+    color: #111111;
+}
+
+.ceramic-page .cc-process-content p {
+    color: #555555;
+}
+
+.ceramic-page .cc-process-count {
+    color: #dedede;
+}
+
+
+/* Keep red accent headings red */
+.ceramic-page .cc-intro h2 em,
+.ceramic-page .cc-benefits h2 em,
+.ceramic-page .cc-process h2 em {
+    color: #f22935;
+}

@@ -1,0 +1,450 @@
+
+/* =============== GALLERY PAGE =============== */
+
+.cc-gallery {
+    background: #fff;
+    color: #101114;
+    font-family: "DM Sans", sans-serif;
+    overflow: clip;
+}
+
+.cc-gallery *,
+.cc-gallery-lightbox * {
+    box-sizing: border-box;
+}
+
+.cc-gallery-container {
+    width: 86.5%;
+    max-width: 1600px;
+    margin-inline: auto;
+}
+
+/* Simple heading — no banner */
+
+.cc-gallery-heading {
+    background: #fff;
+    padding: 65px 0 30px;
+}
+
+.cc-gallery-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 0 25px;
+    color: #6c6c70;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+}
+
+.cc-gallery-eyebrow span {
+    width: 27px;
+    height: 3px;
+    background: #f22935;
+}
+
+.cc-gallery-heading-row {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.cc-gallery-heading h1 {
+    margin: 0;
+    font-family: "Barlow Condensed", sans-serif;
+    font-size: clamp(4.5rem, 8vw, 8rem);
+    font-weight: 900;
+    line-height: .85;
+    letter-spacing: -2px;
+}
+
+.cc-gallery-heading h1 span {
+    color: #f22935;
+}
+
+.cc-gallery-heading-row > p {
+    max-width: 340px;
+    margin: 0 0 5px;
+    color: #6c6c70;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.cc-gallery-line {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 38px;
+    padding: 17px 0;
+    border-top: 1px solid #e6e6e6;
+    border-bottom: 1px solid #e6e6e6;
+    color: #77787b;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+}
+
+/* Four images per row */
+
+.cc-gallery-content {
+    padding: 15px 0 100px;
+    background: #fff;
+}
+
+.cc-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.cc-gallery-item {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    min-width: 0;
+    overflow: hidden;
+    background: #ededed;
+    cursor: zoom-in;
+    outline: none;
+}
+
+.cc-gallery-item img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .5s ease;
+}
+
+.cc-gallery-item:hover img,
+.cc-gallery-item:focus-visible img {
+    transform: scale(1.055);
+}
+
+.cc-gallery-item:focus-visible {
+    outline: 3px solid #f22935;
+    outline-offset: 3px;
+}
+
+.cc-gallery-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 15px;
+    color: #fff;
+    background: linear-gradient(
+        180deg,
+        transparent 35%,
+        rgba(0,0,0,.66) 100%
+    );
+    opacity: 0;
+    transition: opacity .3s ease;
+}
+
+.cc-gallery-item:hover .cc-gallery-overlay,
+.cc-gallery-item:focus-visible .cc-gallery-overlay {
+    opacity: 1;
+}
+
+.cc-gallery-overlay > span {
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.cc-gallery-overlay > i {
+    display: grid;
+    place-items: center;
+    width: 33px;
+    height: 33px;
+    flex: 0 0 33px;
+    border: 1px solid rgba(255,255,255,.7);
+    border-radius: 50%;
+    font-size: 11px;
+}
+
+/* Full-screen popup */
+
+.cc-gallery-lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 30000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 65px 80px;
+    background: rgba(5,6,8,.96);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity .25s ease, visibility .25s ease;
+}
+
+.cc-gallery-lightbox.is-open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+.cc-gallery-lightbox > img {
+    display: block;
+    max-width: 100%;
+    max-height: 82vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+}
+
+.cc-gallery-close,
+.cc-gallery-prev,
+.cc-gallery-next {
+    position: absolute;
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 1px solid rgba(255,255,255,.45);
+    border-radius: 50%;
+    background: rgba(0,0,0,.35);
+    color: #fff;
+    cursor: pointer;
+    transition: background .2s, border-color .2s;
+}
+
+.cc-gallery-close:hover,
+.cc-gallery-prev:hover,
+.cc-gallery-next:hover {
+    background: #f22935;
+    border-color: #f22935;
+}
+
+.cc-gallery-close {
+    top: 20px;
+    right: 25px;
+    font-size: 19px;
+}
+
+.cc-gallery-prev,
+.cc-gallery-next {
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.cc-gallery-prev {
+    left: 22px;
+}
+
+.cc-gallery-next {
+    right: 22px;
+}
+
+.cc-gallery-popup-count {
+    position: absolute;
+    bottom: 22px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* Responsive */
+
+@media (max-width: 1100px) {
+    .cc-gallery-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 15px;
+    }
+}
+
+@media (max-width: 700px) {
+    .cc-gallery-container {
+        width: 88%;
+    }
+
+    .cc-gallery-heading {
+        padding-top: 45px;
+    }
+
+    .cc-gallery-heading-row {
+        display: block;
+    }
+
+    .cc-gallery-heading h1 {
+        font-size: clamp(4rem, 13vw, 6rem);
+        letter-spacing: -1px;
+    }
+
+    .cc-gallery-heading-row > p {
+        margin-top: 20px;
+    }
+
+    .cc-gallery-line {
+        justify-content: flex-start;
+        gap: 12px 22px;
+        font-size: 8px;
+    }
+
+    .cc-gallery-content {
+        padding-bottom: 65px;
+    }
+
+    .cc-gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .cc-gallery-overlay {
+        padding: 9px;
+        opacity: 1;
+    }
+
+    .cc-gallery-overlay > span {
+        font-size: 7px;
+        letter-spacing: .5px;
+    }
+
+    .cc-gallery-overlay > i {
+        width: 27px;
+        height: 27px;
+        flex-basis: 27px;
+        font-size: 9px;
+    }
+
+    .cc-gallery-lightbox {
+        padding: 60px 12px;
+    }
+
+    .cc-gallery-lightbox > img {
+        max-width: 100%;
+        max-height: 72vh;
+    }
+
+    .cc-gallery-close {
+        top: 12px;
+        right: 12px;
+    }
+
+    .cc-gallery-prev {
+        left: 8px;
+    }
+
+    .cc-gallery-next {
+        right: 8px;
+    }
+
+    .cc-gallery-prev,
+    .cc-gallery-next {
+        width: 36px;
+        height: 36px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .cc-gallery *,
+    .cc-gallery-lightbox * {
+        transition: none !important;
+    }
+}
+/* BLACK GALLERY BACKGROUND */
+
+.cc-gallery {
+    background: #08090b;
+    color: #ffffff;
+}
+
+.cc-gallery-heading {
+    background: #08090b;
+    color: #ffffff;
+}
+
+.cc-gallery-eyebrow {
+    color: #bdbdc2;
+}
+
+.cc-gallery-heading h1 {
+    color: #ffffff;
+}
+
+.cc-gallery-heading-row > p {
+    color: #bdbdc2;
+}
+
+.cc-gallery-line {
+    border-top-color: #292a2d;
+    border-bottom-color: #292a2d;
+    color: #bdbdc2;
+}
+
+.cc-gallery-content {
+    background: #08090b;
+}
+
+/* Image gaps blend into the black background */
+.cc-gallery-grid {
+    gap: 18px;
+}
+
+.cc-gallery-item {
+    background: #151619;
+}
+
+/* Popup remains black */
+.cc-gallery-lightbox {
+    background: rgba(0, 0, 0, 0.97);
+}
+
+/* Mobile background */
+@media (max-width: 700px) {
+    .cc-gallery {
+        background: #08090b;
+    }
+
+    .cc-gallery-heading,
+    .cc-gallery-content {
+        background: #08090b;
+    }
+}
+
+/* FIX: GALLERY HEADING OVERLAPPING THE HEADER */
+
+.cc-gallery {
+    position: relative;
+    clear: both;
+}
+
+.cc-gallery-heading {
+    position: relative;
+    padding-top: 100px;
+    margin-top: 0;
+    z-index: 1;
+}
+
+.cc-gallery-heading .cc-gallery-eyebrow {
+    margin-bottom: 25px;
+}
+
+/* Keep heading and description aligned */
+.cc-gallery-heading-row {
+    align-items: center;
+}
+
+/* Tablet */
+@media (max-width: 700px) {
+    .cc-gallery-heading {
+        padding-top: 75px;
+    }
+}
+
+/* Small mobile */
+@media (max-width: 480px) {
+    .cc-gallery-heading {
+        padding-top: 60px;
+    }
+}

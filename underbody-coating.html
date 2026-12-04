@@ -1,0 +1,832 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#08090b">
+
+    <title>Under body Coating | Car Code Premium Auto Studio</title>
+    <meta name="description" content="Discover premium polymer coating for cars, bikes and SUVs at Car Code. Enhance gloss, protect your paint and keep your vehicle looking its best.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+      <link rel="stylesheet" href="underbody-coating.css">
+    
+    
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="site-header" id="siteHeader">
+    <div class="landing-nav">
+        <a href="index.html" class="brand">
+            <img src="images/car-code-logo-white.png" alt="Car Code">
+        </a>
+
+        <button class="drawer-open" id="drawerOpen"
+                aria-label="Open navigation" aria-expanded="false">
+            <span>MENU</span>
+            <i class="fa-solid fa-bars-staggered"></i>
+        </button>
+    </div>
+
+    <div class="sticky-nav">
+        <a href="index.html" class="brand brand-dark">
+            <img src="images/car-code-logo-black.png" alt="Car Code">
+        </a>
+
+        <nav class="desktop-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+
+            <div class="nav-dropdown">
+                <a  class="active"  href="index.html#services">
+                    Services <i class="fa-solid fa-chevron-down"></i>
+                </a>
+                <div class="dropdown-panel">
+                    <a href="polymercoating.html">Polymer Coating</a>
+                    <a href="ceramic-coating.html">Ceramic Coating</a>
+                    <a href="graphene-coating.html">Graphene Coating</a>
+                    <a href="boron-graphene-coating.html">Boron Graphene Coating</a>
+                    <a href="interior-detailing.html">Car Interior Detailing</a>
+                    <a href="underbody-coating.html">Underbody Coating</a>
+                    <a href="car-denting-painting.html">Car Denting &amp; Painting</a>
+                </div>
+            </div>
+
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+
+        <a href="contact.html" class="sticky-cta">
+            GET A QUOTE <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
+
+        <button class="sticky-menu" id="stickyMenu" aria-label="Open navigation">
+            <i class="fa-solid fa-bars-staggered"></i>
+        </button>
+    </div>
+</header>
+
+<!-- DRAWER -->
+
+<div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+<aside class="side-drawer" id="sideDrawer" aria-hidden="true">
+    <div class="drawer-head">
+        <a href="index.html" class="drawer-logo">
+            <img src="images/car-code-logo-white.png" alt="Car Code">
+        </a>
+        <button class="drawer-close" id="drawerClose" aria-label="Close menu">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+    </div>
+
+    <p class="drawer-label">NAVIGATE / CAR CODE</p>
+
+    <nav class="drawer-links">
+        <a href="index.html"><span>01</span>Home<i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        <a href="about.html"><span>02</span>About Us<i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+
+        <div class="drawer-services">
+            <button class="drawer-service-toggle" id="serviceToggle" aria-expanded="false">
+                <span>03</span>Services<i class="fa-solid fa-plus"></i>
+            </button>
+            <div class="drawer-service-list" id="serviceList">
+                <a href="polymercoating.html">Polymer Coating</a>
+                <a href="ceramic-coating.html">Ceramic Coating</a>
+                <a href="graphene-coating.html">Graphene Coating</a>
+                <a href="boron-graphene-coating.html">Boron Graphene Coating</a>
+                <a href="interior-detailing.html">Car Interior Detailing</a>
+                <a href="underbody-coating.html">Underbody Coating</a>
+                <a href="car-denting-painting.html">Car Denting &amp; Painting</a>
+            </div>
+        </div>
+
+        <a href="gallery.html"><span>04</span>Gallery<i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        <a href="contact.html"><span>05</span>Contact Us<i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+    </nav>
+
+    <div class="drawer-bottom">
+        <p>YOUR CAR DESERVES<br><em>THE CAR CODE FINISH.</em></p>
+        <a href="contact.html" class="drawer-contact">
+            START YOUR PROJECT <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <div class="drawer-social">
+            <span>FOLLOW THE DETAIL</span>
+            <div>
+                <a href="https://www.instagram.com/carcodeautostudio/?hl=en" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=61594338495626" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://wa.me/917306664148" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </div>
+</aside>
+
+
+<!-- Add this stylesheet in your existing <head> -->
+<link rel="stylesheet" href="underbody-coating.css">
+
+<!-- Place this main section after your existing navigation drawer
+     and before your existing footer -->
+
+<main class="underbody-new" id="underbodyTop">
+
+ 
+<!-- UNDERBODY COATING — REDESIGNED HERO -->
+<section class="un-hero un-hero-v2">
+
+    <div class="un-hero-v2-image" aria-hidden="true"></div>
+    <div class="un-hero-v2-overlay" aria-hidden="true"></div>
+
+    <div class="un-container un-hero-v2-content">
+
+        
+
+        <div class="un-hero-v2-main">
+            <div class="un-hero-v2-copy">
+
+                <p class="un-hero-v2-eyebrow">
+                    PROTECTION STARTS WHERE YOU CAN'T SEE
+                </p>
+
+                <h1>
+                    BUILT FOR<br>
+                    THE <span>ROAD.</span>
+                </h1>
+
+                <p class="un-hero-v2-description">
+                    Give your vehicle's underside the attention it deserves.
+                    Careful preparation and suitable protection for the
+                    journeys ahead.
+                </p>
+
+                <div class="un-hero-v2-actions">
+                    <a href="contact.html" class="un-hero-v2-button">
+                        BOOK AN INSPECTION
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+
+                    <a href="#un-inspection" class="un-hero-v2-discover">
+                        DISCOVER OUR APPROACH
+                        <i class="fa-solid fa-arrow-down"></i>
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="un-hero-v2-side">
+                <span class="un-hero-v2-side-line"></span>
+                <span>INSPECT</span>
+                <span>PREPARE</span>
+                <span>PROTECT</span>
+            </div>
+        </div>
+
+        <div class="un-hero-v2-bottom">
+            <div class="un-hero-v2-bottom-item">
+                <span class="un-hero-v2-bottom-number">01</span>
+                <div>
+                    <strong>INSPECT FIRST</strong>
+                    <span>Understand the surface</span>
+                </div>
+            </div>
+
+            <div class="un-hero-v2-bottom-item">
+                <span class="un-hero-v2-bottom-number">02</span>
+                <div>
+                    <strong>PREPARE PROPERLY</strong>
+                    <span>Attention to detail</span>
+                </div>
+            </div>
+
+            <div class="un-hero-v2-bottom-item">
+                <span class="un-hero-v2-bottom-number">03</span>
+                <div>
+                    <strong>PROTECT SUITABLY</strong>
+                    <span>Care for the road ahead</span>
+                </div>
+            </div>
+
+            <a href="#un-process" class="un-hero-v2-scroll">
+                EXPLORE THE PROCESS
+                <i class="fa-solid fa-arrow-down"></i>
+            </a>
+        </div>
+
+    </div>
+</section>
+
+
+
+    <!-- INTRO: WHITE EDITORIAL LAYOUT -->
+    <section class="un-intro">
+        <div class="un-container un-intro-grid">
+
+            <div class="un-intro-heading un-reveal">
+                <span class="un-label">THE PART YOU RARELY SEE</span>
+                <h2>BUILT FOR<br>THE <em>UNSEEN.</em></h2>
+                <div class="un-intro-number">01</div>
+            </div>
+
+            <div class="un-intro-copy un-reveal">
+                <p class="un-intro-lead">
+                    Your car's underside deserves more than
+                    an occasional glance.
+                </p>
+                <p>
+                    Water, mud, road debris and everyday grime
+                    can affect vulnerable underbody surfaces.
+                    Our underbody coating service starts with
+                    a proper inspection, careful preparation
+                    and a suitable protective product.
+                </p>
+                <p>
+                    Every vehicle is different. We assess its
+                    condition and recommend an appropriate
+                    treatment instead of taking a one-size-fits-all
+                    approach.
+                </p>
+
+                <a href="#un-inspection" class="un-link">
+                    EXPLORE THE DETAILS
+                    <span><i class="fa-solid fa-arrow-down"></i></span>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- IMAGE STORY: OVERLAPPING EDITORIAL PHOTOGRAPHY -->
+    <section class="un-image-story" id="un-inspection">
+        <div class="un-container">
+
+            <div class="un-story-heading un-reveal">
+                <span class="un-label">A CLOSER LOOK</span>
+                <h2>BELOW THE<br>BODYWORK.</h2>
+            </div>
+
+            <div class="un-story-layout">
+                <figure class="un-story-large un-reveal">
+                    <img src="images/underbody-inspection.png"
+                         alt="Technician inspecting the underside of a vehicle"
+                         loading="lazy">
+                    <figcaption>
+                        <span>01 / INSPECTION</span>
+                        <span>Know the condition first.</span>
+                    </figcaption>
+                </figure>
+
+                <div class="un-story-aside">
+                    <figure class="un-story-small un-reveal">
+                        <img src="images/underbody-chassis.png"
+                             alt="Vehicle chassis viewed from underneath"
+                             loading="lazy">
+                        <figcaption>CHASSIS & STRUCTURAL AREAS</figcaption>
+                    </figure>
+
+                    <div class="un-story-note un-reveal">
+                        <span class="un-note-mark">CC.</span>
+                        <p>
+                            The right treatment begins with
+                            understanding what needs protection
+                            and what should remain untouched.
+                        </p>
+                        <span class="un-note-caption">CAR CODE / DETAILING STANDARD</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- WHITE TECHNICAL SECTION: IMAGE LEFT, CONTENT RIGHT -->
+    <section class="un-technical">
+        <div class="un-container un-technical-grid">
+
+            <div class="un-technical-image un-reveal">
+                <img src="images/underbody-wheel-arch.png"
+                     alt="Wheel arch and underside surfaces being inspected"
+                     loading="lazy">
+
+                <div class="un-technical-image-tag">
+                    <i class="fa-solid fa-crosshairs"></i>
+                    SURFACE-BY-SURFACE ATTENTION
+                </div>
+            </div>
+
+            <div class="un-technical-copy un-reveal">
+                <span class="un-label">THE RIGHT AREAS. THE RIGHT CARE.</span>
+                <h2>NO DETAIL<br>LEFT <em>BEHIND.</em></h2>
+
+                <p>
+                    Underbody protection is not simply about
+                    spraying every visible surface. Materials,
+                    drainage points, moving components and
+                    manufacturer guidance all matter.
+                </p>
+
+                <div class="un-tech-list">
+                    <div>
+                        <span>01</span>
+                        <div>
+                            <h3>Chassis & suitable metal surfaces</h3>
+                            <p>Inspect condition and coating compatibility.</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <span>02</span>
+                        <div>
+                            <h3>Wheel arches & exposed areas</h3>
+                            <p>Assess areas exposed to water and road grime.</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <span>03</span>
+                        <div>
+                            <h3>Panels & protected components</h3>
+                            <p>Keep unsuitable components and openings clear.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="contact.html" class="un-dark-link">
+                    TALK TO OUR TEAM
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+
+
+<!-- NEW UNDERBODY PROCESS SECTION -->
+<section class="un-process-new" id="un-process">
+
+    <div class="un-container">
+
+        <div class="upn-heading">
+            <div class="upn-heading-left">
+                <span class="upn-eyebrow">
+                    <span class="upn-dot"></span>
+                    THE CAR CODE METHOD / 03
+                </span>
+
+                <h2>
+                    PRECISE WORK.<br>
+                    <span>PROPER</span> PROTECTION.
+                </h2>
+            </div>
+
+            <div class="upn-heading-right">
+                <span class="upn-heading-number">04 STEPS</span>
+                <p>
+                    Every great finish begins with the right
+                    preparation. Here's how we approach
+                    underbody protection, step by step.
+                </p>
+            </div>
+        </div>
+
+        <!-- Wide photographic banner -->
+        <div class="upn-banner">
+            <img
+                src="images/underbody-process-banner.png"
+                alt="Professional inspecting a vehicle underbody on a workshop lift"
+                loading="lazy"
+            >
+
+            <div class="upn-banner-shade"></div>
+
+            <div class="upn-banner-copy">
+                <span>BEYOND THE SURFACE</span>
+                <h3>THE DETAILS<br>MAKE THE DIFFERENCE.</h3>
+            </div>
+
+            <div class="upn-banner-tag">
+                <i class="fa-solid fa-shield-halved"></i>
+                <span>CARE AT EVERY STAGE</span>
+            </div>
+        </div>
+
+        <!-- Four clean process cards -->
+        <div class="upn-steps">
+
+            <article class="upn-step">
+                <div class="upn-step-top">
+                    <span class="upn-step-index">01</span>
+                    <span class="upn-step-icon">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </span>
+                </div>
+
+                <h3>INSPECT</h3>
+
+                <p>
+                    Examine the underside, existing coatings,
+                    contamination and visible damage before
+                    choosing the appropriate treatment.
+                </p>
+
+                <span class="upn-step-line"></span>
+            </article>
+
+            <article class="upn-step">
+                <div class="upn-step-top">
+                    <span class="upn-step-index">02</span>
+                    <span class="upn-step-icon">
+                        <i class="fa-solid fa-broom"></i>
+                    </span>
+                </div>
+
+                <h3>PREPARE</h3>
+
+                <p>
+                    Clean suitable surfaces and prepare them
+                    carefully according to the selected
+                    coating's application requirements.
+                </p>
+
+                <span class="upn-step-line"></span>
+            </article>
+
+            <article class="upn-step">
+                <div class="upn-step-top">
+                    <span class="upn-step-index">03</span>
+                    <span class="upn-step-icon">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </span>
+                </div>
+
+                <h3>APPLY</h3>
+
+                <p>
+                    Apply a compatible protective coating
+                    to appropriate areas while keeping
+                    unsuitable components clear.
+                </p>
+
+                <span class="upn-step-line"></span>
+            </article>
+
+            <article class="upn-step">
+                <div class="upn-step-top">
+                    <span class="upn-step-index">04</span>
+                    <span class="upn-step-icon">
+                        <i class="fa-solid fa-clipboard-check"></i>
+                    </span>
+                </div>
+
+                <h3>CHECK</h3>
+
+                <p>
+                    Review the finished application and
+                    follow the recommended curing time
+                    before returning the vehicle to use.
+                </p>
+
+                <span class="upn-step-line"></span>
+            </article>
+
+        </div>
+
+        <!-- Minimal bottom note -->
+        <div class="upn-bottom">
+            <span><i class="fa-solid fa-circle-check"></i> DETAIL-FOCUSED WORK</span>
+            <span>CAR CODE / UNDERBODY CARE</span>
+            <a href="contact.html">
+                BOOK AN INSPECTION
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+        </div>
+
+    </div>
+</section>
+
+
+
+    <!-- DARK PHOTO SECTION -->
+    <section class="un-workshop">
+        <div class="un-workshop-image"></div>
+
+        <div class="un-container un-workshop-inner">
+            <div class="un-workshop-copy un-reveal">
+                <span class="un-label">INSIDE THE WORKSHOP</span>
+                <h2>PREPARATION<br>IS THE <em>DIFFERENCE.</em></h2>
+                <p>
+                    A quality result depends on the work beneath
+                    the coating. We pay attention to cleaning,
+                    surface condition, suitable masking and
+                    application requirements.
+                </p>
+                <a href="contact.html" class="un-white-link">
+                    PLAN YOUR INSPECTION
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="un-workshop-photo un-reveal">
+                <img src="images/underbody-cleaning.png"
+                     alt="Professional preparing the vehicle underside"
+                     loading="lazy">
+                <span>PREPARE RIGHT. PROTECT RIGHT.</span>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- PHOTO GRID -->
+    <section class="un-gallery">
+        <div class="un-container">
+
+            <div class="un-gallery-heading un-reveal">
+                <div>
+                    <span class="un-label">THE WORK IN DETAIL</span>
+                    <h2>UNDERNEATH<br>THE <em>SURFACE.</em></h2>
+                </div>
+                <p>
+                    From inspection to application, every stage
+                    deserves a closer look.
+                </p>
+            </div>
+
+            <div class="un-gallery-grid">
+                <button class="un-gallery-item un-gallery-tall un-reveal"
+                        data-full="images/underbody-suspension.png"
+                        aria-label="View suspension inspection image">
+                    <img src="images/underbody-suspension.png"
+                         alt="Vehicle suspension components"
+                         loading="lazy">
+                    <span>01 <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                </button>
+
+                <button class="un-gallery-item un-reveal"
+                        data-full="images/underbody-floor-pan.png"
+                        aria-label="View floor pan image">
+                    <img src="images/underbody-floor-pan.png"
+                         alt="Vehicle floor pan and underbody panels"
+                         loading="lazy">
+                    <span>02 <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                </button>
+
+                <button class="un-gallery-item un-reveal"
+                        data-full="images/underbody-application.png"
+                        aria-label="View coating application image">
+                    <img src="images/underbody-application.png"
+                         alt="Underbody coating being applied"
+                         loading="lazy">
+                    <span>03 <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                </button>
+
+                <button class="un-gallery-item un-reveal"
+                        data-full="images/underbody-workshop-lift.png"
+                        aria-label="View vehicle lift image">
+                    <img src="images/underbody-workshop-lift.png"
+                         alt="Vehicle lifted for underbody service"
+                         loading="lazy">
+                    <span>04 <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- IMAGE LIGHTBOX -->
+    <div class="un-lightbox" id="unLightbox"
+         aria-hidden="true" role="dialog"
+         aria-label="Underbody image viewer">
+
+        <button class="un-lightbox-close" id="unLightboxClose"
+                aria-label="Close image viewer">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <button class="un-lightbox-arrow un-lightbox-prev"
+                id="unLightboxPrev" aria-label="Previous image">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+
+        <img src="" alt="Expanded underbody service photograph"
+             id="unLightboxImage">
+
+        <button class="un-lightbox-arrow un-lightbox-next"
+                id="unLightboxNext" aria-label="Next image">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+
+        <span class="un-lightbox-count" id="unLightboxCount">01 / 04</span>
+    </div>
+
+
+    <!-- FAQ: CHARCOAL, NO EXTRA RED BACKGROUND -->
+    <section class="un-faq">
+        <div class="un-container un-faq-grid">
+
+            <div class="un-faq-intro un-reveal">
+                <span class="un-label">A FEW ANSWERS</span>
+                <h2>KNOW BEFORE<br>YOU <em>GO.</em></h2>
+                <p>
+                    Have questions about underbody protection?
+                    Here's what to know before booking.
+                </p>
+                <a href="contact.html" class="un-faq-cta">
+                    ASK CAR CODE <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="un-faq-items un-reveal">
+                <details>
+                    <summary>
+                        What is underbody coating?
+                        <i class="fa-solid fa-plus"></i>
+                    </summary>
+                    <p>
+                        It is a protective product applied to suitable
+                        vehicle underside surfaces to help resist
+                        environmental exposure. Performance depends
+                        on the product, preparation and maintenance.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>
+                        Can every vehicle receive the same coating?
+                        <i class="fa-solid fa-plus"></i>
+                    </summary>
+                    <p>
+                        No. Vehicle materials, existing protection,
+                        condition and intended use affect the choice
+                        of treatment. An inspection helps determine
+                        what is appropriate.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>
+                        Does the underside need cleaning first?
+                        <i class="fa-solid fa-plus"></i>
+                    </summary>
+                    <p>
+                        Yes, suitable surfaces need proper cleaning
+                        and preparation. Loose dirt, moisture or
+                        unsuitable existing material can affect the
+                        quality of application.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>
+                        When can I drive the vehicle after treatment?
+                        <i class="fa-solid fa-plus"></i>
+                    </summary>
+                    <p>
+                        It depends on the coating and curing conditions.
+                        Follow the product manufacturer's instructions
+                        and the guidance provided by the service team.
+                    </p>
+                </details>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- FINAL BOOKING SECTION -->
+    <section class="un-final">
+        <div class="un-final-image"></div>
+        <div class="un-final-overlay"></div>
+
+        <div class="un-container un-final-content un-reveal">
+            <span>CAR CODE / UNDERBODY CARE</span>
+            <h2>PROTECT THE<br>PART THAT <em>MATTERS.</em></h2>
+            <p>
+                Book an inspection and discover the right
+                underbody protection for your vehicle.
+            </p>
+            <a href="contact.html" class="un-final-button">
+                BOOK YOUR INSPECTION
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+        </div>
+    </section>
+
+</main>
+
+
+
+
+
+
+<!-- =============== COMPLETELY NEW FOOTER =============== -->
+
+<footer class="footer">
+
+   
+
+    <div class="footer-main">
+
+        <div class="footer-brand-block">
+            <a class="footer-logo" href="index.html">
+                <img src="images/car-code-logo-white.png" alt="Car Code">
+            </a>
+
+            <p>Care for the car you love.<br>Precision in every finish.</p>
+
+            <div class="footer-socials">
+                <a href="https://www.instagram.com/carcodeautostudio/?hl=en" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=61594338495626" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+               <a href="https://wa.me/917306664148"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Chat with us on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+</a>
+            </div>
+        </div>
+
+        <div class="footer-column">
+            <h3>EXPLORE</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+          
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>OUR SERVICES</h3>
+            <a href="polymercoating.html">Polymer Coating</a>
+            <a href="ceramic-coating.html">Ceramic Coating</a>
+            <a href="graphene-coating.html">Graphene Coating</a>
+            <a href="interior-detailing.html">Interior Detailing</a>
+            <a href="car-denting-painting.html">Denting &amp; Painting</a>
+        </div>
+
+        <div class="footer-contact">
+            <h3>LET'S CONNECT</h3>
+
+            <p>
+                Have a question about your car's finish?
+                Our team is ready to help you choose the right care.
+            </p>
+
+            <a class="footer-contact-link" href="contact.html">
+                CONTACT CAR CODE <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+           <span class="footer-note">
+    <i class="fa-solid fa-location-dot"></i>
+    Nagathan Padam, Kunnathupalam, Pantheeramkavu,
+    Kozhikode, Kerala – 673019
+</span>
+        </div>
+
+    </div>
+
+    
+<div class="footer-bottom">
+    <span>
+        © 2026 <a href="https://loontechnologies.in/"
+        target="_blank" rel="noopener noreferrer">
+        LOON TECHNOLOGIES.</a> ALL RIGHTS RESERVED.
+    </span>
+
+    <span>DETAIL. PROTECT. DRIVE.</span>
+
+    <a href="interior-detailing.html">BACK TO TOP ↑</a>
+</div>
+
+
+</footer>
+    <script src="script.js"></script>
+    <script>
+        // About-page reveal animation and footer year. Header/drawer behavior remains in your existing script.js.
+        const aboutObserver = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                    aboutObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.12 });
+        document.querySelectorAll('.ab-reveal').forEach(el => aboutObserver.observe(el));
+        const yearEl = document.getElementById('currentYear');
+        if (yearEl) yearEl.textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>

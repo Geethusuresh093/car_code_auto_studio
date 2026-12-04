@@ -1,0 +1,470 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#08090b">
+    <title>Car Code | Premium Car Detailing</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+     <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+<!-- =============== HEADER =============== -->
+
+<header class="site-header" id="siteHeader">
+
+    <div class="landing-nav">
+        <a href="index.html" class="brand">
+            <img src="images/car-code-logo-white.png" alt="Car Code">
+        </a>
+
+       
+
+        <button class="drawer-open" id="drawerOpen"
+                aria-label="Open navigation" aria-expanded="false">
+            <span>MENU</span>
+            <i class="fa-solid fa-bars-staggered"></i>
+        </button>
+    </div>
+
+    <!-- Sticky navigation after scrolling -->
+    <div class="sticky-nav">
+        <a href="index.html" class="brand brand-dark">
+            <img src="images/car-code-logo-black.png" alt="Car Code">
+        </a>
+
+        <nav class="desktop-links">
+            <a  href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+
+            <div class="nav-dropdown">
+                <a href="#services">Services <i class="fa-solid fa-chevron-down"></i></a>
+
+                <div class="dropdown-panel">
+                    <a href="polymercoating.html">Polymer Coating</a>
+                    <a href="ceramic-coating.html">Ceramic Coating</a>
+                    <a href="graphene-coating.html">Graphene Coating</a>
+                    <a href="boron-graphene-coating.html">Boron Graphene Coating</a>
+                    <a href="interior-detailing.html">Car Interior Detailing</a>
+                    <a href="underbody-coating.html">Underbody Coating</a>
+                    <a href="car-denting-painting.html">Car Denting &amp; Painting</a>
+                </div>
+            </div>
+
+            <a  href="gallery.html">Gallery</a>
+            <a  class="active" href="contact.html">Contact Us</a>
+        </nav>
+
+        <a href="contact.html" class="sticky-cta">
+            GET A QUOTE <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
+
+        <button class="sticky-menu" id="stickyMenu" aria-label="Open navigation">
+            <i class="fa-solid fa-bars-staggered"></i>
+        </button>
+    </div>
+</header>
+
+
+<!-- =============== RIGHT SIDE DRAWER =============== -->
+
+<div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+<aside class="side-drawer" id="sideDrawer" aria-hidden="true">
+
+    <div class="drawer-head">
+        <a href="index.html" class="drawer-logo">
+            <img src="images/car-code-logo-white.png" alt="Car Code">
+        </a>
+
+        <button class="drawer-close" id="drawerClose" aria-label="Close menu">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+    </div>
+
+    <p class="drawer-label">NAVIGATE / CAR CODE</p>
+
+    <nav class="drawer-links">
+        <a href="index.html"><span>01</span>Home<i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        <a href="about.html"><span>02</span>About Us<i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+
+        <div class="drawer-services">
+            <button class="drawer-service-toggle" id="serviceToggle" aria-expanded="false">
+                <span>03</span>Services<i class="fa-solid fa-plus"></i>
+            </button>
+
+            <div class="drawer-service-list" id="serviceList">
+                <a href="polymercoating.html">Polymer Coating</a>
+                <a href="ceramic-coating.html">Ceramic Coating</a>
+                <a href="graphene-coating.html">Graphene Coating</a>
+                <a href="boron-graphene-coating.html">Boron Graphene Coating</a>
+                <a href="interior-detailing.html">Car Interior Detailing</a>
+                <a href="underbody-coating.html">Underbody Coating</a>
+                <a href="car-denting-painting.html">Car Denting &amp; Painting</a>
+            </div>
+        </div>
+
+        <a href="gallery.html"><span>04</span>Gallery<i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        <a href="contact.html"><span>05</span>Contact Us<i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+    </nav>
+
+    <div class="drawer-bottom">
+        <p>YOUR CAR DESERVES<br><em>THE CAR CODE FINISH.</em></p>
+
+        <a href="contact.html" class="drawer-contact">
+            START YOUR PROJECT <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+        <div class="drawer-social">
+            <span>FOLLOW THE DETAIL</span>
+            <div>
+                <a href="https://www.instagram.com/carcodeautostudio/?hl=en" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=61594338495626" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://wa.me/917306664148"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Chat with us on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+</a>
+            </div>
+        </div>
+    </div>
+
+</aside>
+
+  
+<main class="cc-contact">
+
+  <!-- 01. LUXURY HERO BANNER -->
+  <section class="cc-hero">
+    <img
+      src="images/contact-studio2.png"
+      alt="Premium car detailing at Car Code Auto Studio"
+      class="cc-hero-image"
+      fetchpriority="high"
+    >
+
+    <div class="cc-hero-overlay"></div>
+
+    <div class="cc-container cc-hero-inner">
+      <div class="cc-hero-label">
+        <span></span> CAR CODE AUTO STUDIO
+      </div>
+
+      <h1>
+        LET'S MAKE<br>
+        YOUR CAR <em>ICONIC.</em>
+      </h1>
+
+      <p>Premium care. Exceptional finishes. A personal touch.</p>
+
+      <a href="#contact-info" class="cc-hero-link">
+        CONNECT WITH US
+        <span><i class="fa-solid fa-arrow-down"></i></span>
+      </a>
+    </div>
+
+    <div class="cc-hero-bottom">
+      <span>CONTACT / 01</span>
+      <span>PRECISION IN EVERY DETAIL</span>
+    </div>
+  </section>
+
+
+  <!-- 02. CONTACT SECTION -->
+  <section class="cc-contact-section" id="contact-info">
+    <div class="cc-container">
+
+      
+
+      <div class="cc-contact-layout">
+
+        <!-- DIRECT CONTACT -->
+        <div class="cc-contact-left">
+          <span class="cc-label">HAVE A PROJECT IN MIND?</span>
+
+          <h3>LET'S TALK<br>ABOUT YOUR <em>RIDE.</em></h3>
+
+          <p class="cc-contact-description">
+            Speak directly with our studio team and discover the right
+            detailing solution for your car.
+          </p>
+
+<a class="cc-phone-link cc-address-link"
+   href="https://www.google.com/maps/search/?api=1&query=Car+Code+Auto+Studio"
+   target="_blank"
+   rel="noopener noreferrer">
+
+    <span class="cc-phone-icon">
+        <i class="fa-solid fa-location-dot"></i>
+    </span>
+
+    <span class="cc-phone-content">
+        <small>VISIT OUR STUDIO</small>
+        <strong>Car Code Auto Studio</strong>
+        <span class="cc-address-text">
+          Nagathan padam, Kunnathupalam, Pantheeramkavu, Kozhikode, Keralam 673019
+        </span>
+    </span>
+
+    <i class="fa-solid fa-arrow-up-right-from-square cc-contact-arrow"></i>
+</a>
+
+          <a class="cc-phone-link" href="tel:+917306664148">
+            <span class="cc-phone-icon">
+              <i class="fa-solid fa-phone"></i>
+            </span>
+
+            <span class="cc-phone-content">
+              <small>CALL OUR STUDIO</small>
+              <strong>+91 73066 64148</strong>
+            </span>
+
+            <i class="fa-solid fa-arrow-up-right-from-square cc-contact-arrow"></i>
+          </a>
+
+          <a class="cc-phone-link cc-whatsapp-link"
+             href="https://wa.me/917306664148"
+             target="_blank"
+             rel="noopener noreferrer">
+
+            <span class="cc-phone-icon">
+              <i class="fa-brands fa-whatsapp"></i>
+            </span>
+
+            <span class="cc-phone-content">
+              <small>QUICK ENQUIRIES</small>
+              <strong>Chat on WhatsApp</strong>
+            </span>
+
+            <i class="fa-solid fa-arrow-up-right-from-square cc-contact-arrow"></i>
+          </a>
+        </div>
+
+        <!-- SOCIAL CONNECTIONS -->
+        <div class="cc-social-panel">
+          <div class="cc-social-panel-top">
+            <span class="cc-label">FOLLOW THE DETAIL</span>
+            <span class="cc-social-star">✳</span>
+          </div>
+
+          <h3>SEE THE<br><em>TRANSFORMATION.</em></h3>
+
+          <p>
+            Explore our work, follow our latest detailing projects,
+            and stay connected with Car Code.
+          </p>
+
+          <a class="cc-social-row"
+             href="https://www.instagram.com/carcodeautostudio/?hl=en"
+             target="_blank"
+             rel="noopener noreferrer">
+
+            <span class="cc-social-brand">
+              <i class="fa-brands fa-instagram"></i>
+            </span>
+
+            <span class="cc-social-name">
+              <strong>Instagram</strong>
+              <small>Our latest work and finishes</small>
+            </span>
+
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+
+          <a class="cc-social-row"
+             href="https://www.facebook.com/profile.php?id=61594338495626"
+             target="_blank"
+             rel="noopener noreferrer">
+
+            <span class="cc-social-brand">
+              <i class="fa-brands fa-facebook-f"></i>
+            </span>
+
+            <span class="cc-social-name">
+              <strong>Facebook</strong>
+              <small>Follow Car Code Auto Studio</small>
+            </span>
+
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+
+          <div class="cc-social-footer">
+            <span>CAR CODE / EST. FOR EXCELLENCE</span>
+            <span>CC.</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- 03. STUDIO LOCATION & MAP -->
+  <section class="cc-map-section" id="location">
+    <div class="cc-container">
+
+      <div class="cc-map-heading">
+        <div>
+          <div class="cc-eyebrow">
+            <span>02</span> FIND OUR STUDIO
+          </div>
+
+          <h2>
+            YOUR NEXT<br>
+            STOP IS <em>HERE.</em>
+          </h2>
+
+          <p>
+            Come by and talk to us about giving your vehicle
+            the attention it deserves.
+          </p>
+        </div>
+
+        <a
+          class="cc-directions-btn"
+          href="https://www.google.com/maps/search/?api=1&query=Car+Code+Auto+Studio"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span>GET DIRECTIONS</span>
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
+      </div>
+
+      <div class="cc-map-wrap">
+        <iframe
+          title="Car Code Auto Studio location on Google Maps"
+          src="https://maps.google.com/maps?q=Car%20Code%20Auto%20Studio&t=&z=14&ie=UTF8&iwloc=&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen>
+        </iframe>
+
+        <div class="cc-map-overlay-card">
+          <div class="cc-map-location-icon">
+            <i class="fa-solid fa-location-dot"></i>
+          </div>
+
+          <div>
+            <strong>CAR CODE AUTO STUDIO</strong>
+            <span>Find us on Google Maps</span>
+          </div>
+
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=Car+Code+Auto+Studio"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Open Google Maps directions"
+          >
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="cc-map-bottom">
+        <span><i class="fa-solid fa-phone"></i> +91 73066 64148</span>
+        <a href="tel:+917306664148">CALL BEFORE YOU VISIT <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+
+<!-- =============== COMPLETELY NEW FOOTER =============== -->
+
+<footer class="footer">
+
+   
+
+    <div class="footer-main">
+
+        <div class="footer-brand-block">
+            <a class="footer-logo" href="index.html">
+                <img src="images/car-code-logo-white.png" alt="Car Code">
+            </a>
+
+            <p>Care for the car you love.<br>Precision in every finish.</p>
+
+            <div class="footer-socials">
+                <a href="https://www.instagram.com/carcodeautostudio/?hl=en" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=61594338495626" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+               <a href="https://wa.me/917306664148"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Chat with us on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+</a>
+            </div>
+        </div>
+
+        <div class="footer-column">
+            <h3>EXPLORE</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+          
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>OUR SERVICES</h3>
+            <a href="polymercoating.html">Polymer Coating</a>
+            <a href="ceramic-coating.html">Ceramic Coating</a>
+            <a href="graphene-coating.html">Graphene Coating</a>
+            <a href="interior-detailing.html">Interior Detailing</a>
+            <a href="car-denting-painting.html">Denting &amp; Painting</a>
+        </div>
+
+        <div class="footer-contact">
+            <h3>LET'S CONNECT</h3>
+
+            <p>
+                Have a question about your car's finish?
+                Our team is ready to help you choose the right care.
+            </p>
+
+            <a class="footer-contact-link" href="contact.html">
+                CONTACT CAR CODE <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+            <span class="footer-note">
+    <i class="fa-solid fa-location-dot"></i>
+    Nagathan Padam, Kunnathupalam, Pantheeramkavu,
+    Kozhikode, Kerala – 673019
+</span>
+        </div>
+
+    </div>
+
+    
+<div class="footer-bottom">
+    <span>
+        © 2026 <a href="https://loontechnologies.in/"
+        target="_blank" rel="noopener noreferrer">
+        LOON TECHNOLOGIES.</a> ALL RIGHTS RESERVED.
+    </span>
+
+    <span>DETAIL. PROTECT. DRIVE.</span>
+
+    <a href="#siteHeader">BACK TO TOP ↑</a>
+</div>
+
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

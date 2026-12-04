@@ -1,0 +1,531 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#08090b">
+
+    <title>Polymer Coating | Car Code Premium Auto Studio</title>
+    <meta name="description" content="Discover premium polymer coating for cars, bikes and SUVs at Car Code. Enhance gloss, protect your paint and keep your vehicle looking its best.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="polymer-coating.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="site-header" id="siteHeader">
+    <div class="landing-nav">
+        <a href="index.html" class="brand">
+            <img src="images/car-code-logo-white.png" alt="Car Code">
+        </a>
+
+        <button class="drawer-open" id="drawerOpen"
+                aria-label="Open navigation" aria-expanded="false">
+            <span>MENU</span>
+            <i class="fa-solid fa-bars-staggered"></i>
+        </button>
+    </div>
+
+    <div class="sticky-nav">
+        <a href="index.html" class="brand brand-dark">
+            <img src="images/car-code-logo-black.png" alt="Car Code">
+        </a>
+
+        <nav class="desktop-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+
+            <div class="nav-dropdown">
+                <a href="index.html#services">
+                    Services <i class="fa-solid fa-chevron-down"></i>
+                </a>
+                <div class="dropdown-panel">
+                    <a href="polymercoating.html">Polymer Coating</a>
+                    <a href="ceramic-coating.html">Ceramic Coating</a>
+                    <a href="graphene-coating.html">Graphene Coating</a>
+                    <a href="boron-graphene-coating.html">Boron Graphene Coating</a>
+                    <a href="interior-detailing.html">Car Interior Detailing</a>
+                    <a href="underbody-coating.html">Underbody Coating</a>
+                    <a href="car-denting-painting.html">Car Denting &amp; Painting</a>
+                </div>
+            </div>
+
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+
+        <a href="contact.html" class="sticky-cta">
+            GET A QUOTE <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
+
+        <button class="sticky-menu" id="stickyMenu" aria-label="Open navigation">
+            <i class="fa-solid fa-bars-staggered"></i>
+        </button>
+    </div>
+</header>
+
+<!-- DRAWER -->
+
+<div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+<aside class="side-drawer" id="sideDrawer" aria-hidden="true">
+    <div class="drawer-head">
+        <a href="index.html" class="drawer-logo">
+            <img src="images/car-code-logo-white.png" alt="Car Code">
+        </a>
+        <button class="drawer-close" id="drawerClose" aria-label="Close menu">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+    </div>
+
+    <p class="drawer-label">NAVIGATE / CAR CODE</p>
+
+    <nav class="drawer-links">
+        <a href="index.html"><span>01</span>Home<i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        <a href="about.html"><span>02</span>About Us<i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+
+        <div class="drawer-services">
+            <button class="drawer-service-toggle" id="serviceToggle" aria-expanded="false">
+                <span>03</span>Services<i class="fa-solid fa-plus"></i>
+            </button>
+            <div class="drawer-service-list" id="serviceList">
+                <a href="polymercoating.html">Polymer Coating</a>
+                <a href="ceramic-coating.html">Ceramic Coating</a>
+                <a href="graphene-coating.html">Graphene Coating</a>
+                <a href="boron-graphene-coating.html">Boron Graphene Coating</a>
+                <a href="interior-detailing.html">Car Interior Detailing</a>
+                <a href="underbody-coating.html">Underbody Coating</a>
+                <a href="car-denting-painting.html">Car Denting &amp; Painting</a>
+            </div>
+        </div>
+
+        <a href="gallery.html"><span>04</span>Gallery<i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        <a href="contact.html"><span>05</span>Contact Us<i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+    </nav>
+
+    <div class="drawer-bottom">
+        <p>YOUR CAR DESERVES<br><em>THE CAR CODE FINISH.</em></p>
+        <a href="contact.html" class="drawer-contact">
+            START YOUR PROJECT <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <div class="drawer-social">
+            <span>FOLLOW THE DETAIL</span>
+            <div>
+                <a href="https://www.instagram.com/carcodeautostudio/?hl=en" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=61594338495626" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://wa.me/917306664148" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </div>
+</aside>
+
+
+<main class="polymer-v2">
+
+    <!-- HERO: FULL-BLEED IMAGE -->
+    <section class="p2-hero">
+        <div class="p2-hero-image"></div>
+        <div class="p2-hero-shade"></div>
+
+        <div class="p2-hero-content">
+            <div class="p2-eyebrow reveal">
+                <span>CAR CODE</span><i></i><span>SURFACE STUDIO / 01</span>
+            </div>
+
+            <h1 class="reveal">
+                THE ART<br>
+                OF <em>GLOSS.</em>
+            </h1>
+
+            <div class="p2-hero-bottom reveal">
+                <p>Precision-applied polymer coating for a deeper shine and a finish that deserves attention.</p>
+                <a href="contact.html" class="p2-round-link">
+                    <span>BOOK YOUR<br>DETAILING</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+            </div>
+        </div>
+
+        <span class="p2-hero-vertical">REFINED SURFACES. EXTRAORDINARY DRIVES.</span>
+        <span class="p2-hero-number">01 — 07</span>
+    </section>
+
+    <!-- INTRO: TYPOGRAPHY + OVERLAPPING IMAGES -->
+    <section class="p2-intro">
+        <div class="p2-intro-heading reveal">
+            <span class="p2-label">01 / THE PHILOSOPHY</span>
+            <h2>NOT JUST CLEAN.<br><em>UNFORGETTABLE.</em></h2>
+        </div>
+
+        <div class="p2-intro-layout">
+            <div class="p2-intro-copy reveal">
+                <p class="p2-large-copy">
+                    A beautiful finish is never an accident.
+                </p>
+                <p>
+                    Polymer coating is all about enhancing the appearance
+                    of your vehicle while adding a protective layer over
+                    properly prepared paint. At Car Code, the focus is on
+                    thoughtful preparation, careful application and a
+                    polished final result.
+                </p>
+                <a href="contact.html" class="p2-line-link">
+                    FIND YOUR FINISH <i class="fa-solid fa-arrow-right"></i>
+                </a>
+                <span class="p2-side-note">DETAIL / PROTECT / DRIVE</span>
+            </div>
+
+            <div class="p2-intro-collage">
+                <figure class="p2-photo p2-photo-main reveal">
+                    <img src="images/polymerpaint.png"
+                         alt="Car undergoing polymer coating"
+                         loading="lazy">
+                    <figcaption>01 — THE SURFACE</figcaption>
+                </figure>
+
+                <figure class="p2-photo p2-photo-small reveal">
+                    <img src="images/polymersmall.png"
+                         alt="Reflection on polished vehicle paint"
+                         loading="lazy">
+                    <figcaption>02 — THE REFLECTION</figcaption>
+                </figure>
+
+                <span class="p2-collage-stamp">CC<br><b>STUDIO</b></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- FULL WIDTH STATEMENT -->
+    <section class="p2-statement">
+        <div class="p2-statement-bg"></div>
+        <div class="p2-statement-overlay"></div>
+        <div class="p2-statement-content reveal">
+            <span class="p2-label">02 / THE FINISH</span>
+            <h2>LET THE<br>PAINT <em>SPEAK.</em></h2>
+            <p>
+                A clean surface. A refined shine. A vehicle that looks
+                cared for from every angle.
+            </p>
+        </div>
+        <span class="p2-statement-index">THE POLYMER EDITION</span>
+    </section>
+
+    <!-- BENEFITS: EDITORIAL ROWS -->
+    <section class="p2-benefits">
+        <div class="p2-benefits-heading reveal">
+            <span class="p2-label">03 / WHY POLYMER</span>
+            <h2>THE DETAILS<br><em>MAKE THE DIFFERENCE.</em></h2>
+        </div>
+
+        <div class="p2-benefit-row reveal">
+            <span class="p2-benefit-no">01</span>
+            <div class="p2-benefit-title">
+                <i class="fa-regular fa-sun"></i>
+                <h3>DEEPER-LOOKING GLOSS</h3>
+            </div>
+            <p>Enhance the appearance of your vehicle's paint with a smooth, reflective finish.</p>
+            <span class="p2-benefit-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+        </div>
+
+        <div class="p2-benefit-row reveal">
+            <span class="p2-benefit-no">02</span>
+            <div class="p2-benefit-title">
+                <i class="fa-solid fa-shield-halved"></i>
+                <h3>EVERYDAY SURFACE CARE</h3>
+            </div>
+            <p>Add a layer of protection against common environmental contaminants and everyday exposure.</p>
+            <span class="p2-benefit-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+        </div>
+
+        <div class="p2-benefit-row reveal">
+            <span class="p2-benefit-no">03</span>
+            <div class="p2-benefit-title">
+                <i class="fa-solid fa-droplet"></i>
+                <h3>SIMPLER MAINTENANCE</h3>
+            </div>
+            <p>Help make routine washing easier when the coating is maintained as recommended.</p>
+            <span class="p2-benefit-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+        </div>
+
+        <div class="p2-benefit-row reveal">
+            <span class="p2-benefit-no">04</span>
+            <div class="p2-benefit-title">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                <h3>A REFINED APPEARANCE</h3>
+            </div>
+            <p>Give your car, bike or SUV a cared-for appearance with a finish tailored to its surface.</p>
+            <span class="p2-benefit-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+        </div>
+
+        <p class="p2-disclaimer">
+            Results and durability depend on paint condition, product selection,
+            application and maintenance. Polymer coating does not make paint
+            scratch-proof.
+        </p>
+    </section>
+
+    <!-- PROCESS: IMAGE BACKGROUND -->
+    <section class="p2-process">
+        <div class="p2-process-image"></div>
+        <div class="p2-process-shade"></div>
+
+        <div class="p2-process-inner">
+            <div class="p2-process-intro reveal">
+                <span class="p2-label">04 / THE PROCESS</span>
+                <h2>PREPARATION<br>IS <em>EVERYTHING.</em></h2>
+                <p>Every stage contributes to the final appearance. The process is adapted to the condition of your vehicle and the selected product.</p>
+            </div>
+
+            <div class="p2-process-steps">
+                <article class="p2-step reveal">
+                    <span>01</span>
+                    <div>
+                        <h3>PREPARE</h3>
+                        <p>Exterior wash and appropriate surface decontamination.</p>
+                    </div>
+                </article>
+                <article class="p2-step reveal">
+                    <span>02</span>
+                    <div>
+                        <h3>INSPECT</h3>
+                        <p>Assess the paint condition and identify areas needing attention.</p>
+                    </div>
+                </article>
+                <article class="p2-step reveal">
+                    <span>03</span>
+                    <div>
+                        <h3>APPLY</h3>
+                        <p>Apply the chosen polymer product according to its instructions.</p>
+                    </div>
+                </article>
+                <article class="p2-step reveal">
+                    <span>04</span>
+                    <div>
+                        <h3>REFINE</h3>
+                        <p>Inspect the finished surface and explain the aftercare routine.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- VEHICLE SHOWCASE -->
+    <section class="p2-showcase">
+        <div class="p2-showcase-heading reveal">
+            <span class="p2-label">05 / MADE FOR YOUR MACHINE</span>
+            <h2>ONE PASSION.<br><em>EVERY KIND OF RIDE.</em></h2>
+            <p>From everyday elegance to off-road attitude, give every vehicle the attention it deserves.</p>
+        </div>
+
+        <div class="p2-vehicle-grid">
+
+            <article class="p2-vehicle p2-vehicle-car reveal">
+                <img src="images/polymer-luxury-car.png"
+                     alt="Luxury car polymer coating" loading="lazy">
+                <div class="p2-vehicle-caption">
+                    <span>01 / AUTOMOTIVE</span>
+                    <h3>THE<br>FOUR-WHEEL ICON.</h3>
+                    <p>Refined shine. Clean lines.</p>
+                </div>
+            </article>
+
+            <article class="p2-vehicle p2-vehicle-bike reveal">
+                <img src="images/polymer-sports-bike.png"
+                     alt="Sports bike surface detailing" loading="lazy">
+                <div class="p2-vehicle-caption">
+                    <span>02 / MOTORCYCLE</span>
+                    <h3>BUILT TO<br>STAND OUT.</h3>
+                    <p>Care for every curve.</p>
+                </div>
+            </article>
+
+            <article class="p2-vehicle p2-vehicle-gypsy reveal">
+                <img src="images/polymer-gypsy-4x4.png"
+                     alt="Gypsy 4x4 vehicle detailing" loading="lazy">
+                <div class="p2-vehicle-caption">
+                    <span>03 / GYPSY &amp; 4X4</span>
+                    <h3>WILD<br>BY NATURE.</h3>
+                    <p>Adventure-ready character.</p>
+                </div>
+            </article>
+
+            <article class="p2-vehicle p2-vehicle-detail reveal">
+                <img src="images/polymer-car-closeup.png"
+                     alt="Close-up of a polished vehicle exterior" loading="lazy">
+                <div class="p2-vehicle-caption">
+                    <span>04 / SURFACE DETAIL</span>
+                    <h3>THE FINISH<br>IS EVERYTHING.</h3>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- DETAIL IMAGE STRIP -->
+    <section class="p2-image-strip">
+        <div class="p2-image-strip-heading reveal">
+            <span class="p2-label">06 / THE DETAIL EDIT</span>
+            <h2>LOOK CLOSER.</h2>
+        </div>
+
+        <div class="p2-strip-grid">
+            <figure class="p2-strip-item reveal">
+                <img src="images/polymer-car-reflection.png"
+                     alt="Vehicle paint reflection" loading="lazy">
+                <figcaption>THE REFLECTION</figcaption>
+            </figure>
+            <figure class="p2-strip-item reveal">
+                <img src="images/polymer-bike-detail.png"
+                     alt="Motorcycle detailing close-up" loading="lazy">
+                <figcaption>THE CRAFT</figcaption>
+            </figure>
+            <figure class="p2-strip-item reveal">
+                <img src="images/polymer-suv-detail.png"
+                     alt="SUV exterior detail" loading="lazy">
+                <figcaption>THE CHARACTER</figcaption>
+            </figure>
+            <figure class="p2-strip-item reveal">
+                <img src="images/polymer-application.png"
+                     alt="Polymer coating application" loading="lazy">
+                <figcaption>THE APPLICATION</figcaption>
+            </figure>
+            <figure class="p2-strip-item reveal">
+                <img src="images/polymer-polishing.png"
+                     alt="Vehicle paint polishing" loading="lazy">
+                <figcaption>THE PREPARATION</figcaption>
+            </figure>
+            <figure class="p2-strip-item reveal">
+                <img src="images/polymer-finished-car.png"
+                     alt="Finished detailed car" loading="lazy">
+                <figcaption>THE FINAL LOOK</figcaption>
+            </figure>
+        </div>
+    </section>
+
+    <!-- AFTERCARE: FULL-WIDTH BACKGROUND -->
+    <section class="p2-aftercare">
+        <div class="p2-aftercare-bg"></div>
+        <div class="p2-aftercare-shade"></div>
+        <div class="p2-aftercare-content reveal">
+            <span class="p2-label">07 / AFTER THE DETAIL</span>
+            <h2>KEEP IT<br><em>LOOKING RIGHT.</em></h2>
+            <p>
+                Give your finish the right care. Follow the recommended curing
+                period, use suitable wash products and maintain the surface regularly.
+            </p>
+            <a href="contact.html" class="p2-button">
+                ASK ABOUT AFTERCARE <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="p2-final">
+        <div class="p2-final-image"></div>
+        <div class="p2-final-overlay"></div>
+
+        <div class="p2-final-content reveal">
+            <span class="p2-label">CAR CODE / YOUR NEXT DETAIL</span>
+            <h2>READY FOR<br><em>THE GLOSS?</em></h2>
+            <p>Bring your car, bike or Gypsy to Car Code for a finish that gets noticed.</p>
+
+            <div class="p2-final-actions">
+                <a href="contact.html" class="p2-button">
+                    BOOK YOUR VISIT <i class="fa-solid fa-arrow-right"></i>
+                </a>
+                <a href="https://wa.me/917306664148"
+                   target="_blank" rel="noopener noreferrer" class="p2-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> CHAT ON WHATSAPP
+                </a>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+    <div class="footer-main">
+
+        <div class="footer-brand-block">
+            <a class="footer-logo" href="index.html">
+                <img src="images/car-code-logo-white.png" alt="Car Code">
+            </a>
+            <p>Care for the car you love.<br>Precision in every finish.</p>
+
+            <div class="footer-socials">
+                <a href="https://www.instagram.com/carcodeautostudio/?hl=en" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.facebook.com/profile.php?id=61594338495626" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://wa.me/917306664148" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-column">
+            <h3>EXPLORE</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="index.html#services">Services</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>OUR SERVICES</h3>
+            <a href="polymercoating.html">Polymer Coating</a>
+            <a href="ceramic-coating.html">Ceramic Coating</a>
+            <a href="graphene-coating.html">Graphene Coating</a>
+            <a href="interior-detailing.html">Interior Detailing</a>
+            <a href="car-denting-painting.html">Denting &amp; Painting</a>
+        </div>
+
+        <div class="footer-contact">
+            <h3>LET'S CONNECT</h3>
+            <p>
+                Have a question about your car's finish?
+                Our team is ready to help you choose the right care.
+            </p>
+            <a class="footer-contact-link" href="contact.html">
+                CONTACT CAR CODE <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          <span class="footer-note">
+    <i class="fa-solid fa-location-dot"></i>
+    Nagathan Padam, Kunnathupalam, Pantheeramkavu,
+    Kozhikode, Kerala – 673019
+</span>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <span>
+            © 2026
+            <a href="https://loontechnologies.in/" target="_blank" rel="noopener noreferrer">
+                LOON TECHNOLOGIES.
+            </a>
+            ALL RIGHTS RESERVED.
+        </span>
+        <span>DETAIL. PROTECT. DRIVE.</span>
+        <a href="#siteHeader">BACK TO TOP ↑</a>
+    </div>
+</footer>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+
+
+</body>
+</html>
